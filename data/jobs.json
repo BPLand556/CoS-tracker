@@ -8963,7 +8963,7 @@
     "0ec72e85f49e23b1": {
       "company": "Threadline Wealth",
       "first_seen": "2026-11-27T16:07:06Z",
-      "last_seen": "2026-11-28T15:00:58Z",
+      "last_seen": "2026-11-28T23:20:30Z",
       "location": "Bellevue, King County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -36538,7 +36538,7 @@
     "3f56e6939e978755": {
       "company": "Banfield Pet Hospital",
       "first_seen": "2026-11-28T01:03:45Z",
-      "last_seen": "2026-11-28T15:00:58Z",
+      "last_seen": "2026-11-28T23:20:30Z",
       "location": "Beach, Orange County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -43509,7 +43509,7 @@
     "4b46b8f7512a0b72": {
       "company": "New York State Executive Chamber",
       "first_seen": "2026-11-28T01:03:45Z",
-      "last_seen": "2026-11-28T15:00:58Z",
+      "last_seen": "2026-11-28T23:20:30Z",
       "location": "New York, US",
       "slug": "adzuna",
       "source": "adzuna",
@@ -53634,13 +53634,14 @@
       "url": "https://www.adzuna.com/land/ad/5933577337?se=DhvdBmvL8RGjutuTSb6jOA&utm_medium=api&utm_source=f62da352&v=C8CB53532E3AEED66FFF911DFCAF1F866292196E"
     },
     "5d64af57d3fefcaa": {
+      "closed_at": "2026-11-28T23:20:30Z",
       "company": "Department of Veterans Affairs",
       "first_seen": "2026-11-28T15:00:58Z",
       "last_seen": "2026-11-28T15:00:58Z",
       "location": "Salisbury, Rowan County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Seeking Associate Chief of Staff (Physician) for Pathology and Laboratory Medicine at Salisbury VA Medical Center - Sign-On Bonus Authorized!",
       "url": "https://www.adzuna.com/land/ad/5979422724?se=_tonkzzr8RGTKtsZlPx8Mw&utm_medium=api&utm_source=f62da352&v=DF97899ED38C704CB7A241A9DE2C00ED2150ED0E"
     },
@@ -54353,13 +54354,14 @@
       "url": "https://www.adzuna.com/land/ad/5861960628?se=bJ2E_PSl8RGcDKTgeJgFAQ&utm_medium=api&utm_source=f62da352&v=A9D4DB001B8C92F3319CEBE0361F42C23B05E139"
     },
     "5ed0a8f347675b59": {
+      "closed_at": "2026-11-28T23:20:30Z",
       "company": "The Clearing House",
       "first_seen": "2026-11-28T15:00:58Z",
       "last_seen": "2026-11-28T15:00:58Z",
       "location": "Lower Manhattan, Manhattan",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff Office Intern",
       "url": "https://www.adzuna.com/land/ad/5980584187?se=hKrKkDzr8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=f62da352&v=8B81A119CE24F0009C8F677E685A749603C6EEBF"
     },
@@ -59010,7 +59012,7 @@
     "6699f3fd6abbab6b": {
       "company": "Beacon Hill Staffing Group",
       "first_seen": "2026-11-28T15:00:58Z",
-      "last_seen": "2026-11-28T15:00:58Z",
+      "last_seen": "2026-11-28T23:20:30Z",
       "location": "Boston, Suffolk County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -60709,6 +60711,17 @@
       "status": "closed",
       "title": "Chief of Staff to Chief Communications & Marketing Officer",
       "url": "https://www.adzuna.com/land/ad/5910463642?se=Xng_Pum_8RGfzYz2sekrnQ&utm_medium=api&utm_source=f62da352&v=CE6B34ED2183609E7377DCC4E97D8F291DCD7559"
+    },
+    "69dc552a1e5435c3": {
+      "company": "Department of Veterans Affairs",
+      "first_seen": "2026-11-28T23:20:30Z",
+      "last_seen": "2026-11-28T23:20:30Z",
+      "location": "Salisbury, Rowan County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Seeking Associate Chief of Staff (Physician) for Pathology and Laboratory Medicine at Salisbury VA Medical Center - Sign-On Bonus Authorized!",
+      "url": "https://www.adzuna.com/land/ad/5979422724?se=6Ic5WYLr8RGPKfIUkWfQjg&utm_medium=api&utm_source=f62da352&v=DF97899ED38C704CB7A241A9DE2C00ED2150ED0E"
     },
     "69df3499d76911ee": {
       "closed_at": "2026-09-25T16:30:29Z",
@@ -62945,7 +62958,7 @@
     "6dfff1ba9b180333": {
       "company": "Berkeley Lab",
       "first_seen": "2026-11-27T16:07:06Z",
-      "last_seen": "2026-11-28T15:00:58Z",
+      "last_seen": "2026-11-28T23:20:30Z",
       "location": "Berkeley, Alameda County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -65356,7 +65369,7 @@
     "71e9153a80410d31": {
       "company": "Family Office",
       "first_seen": "2026-11-27T16:07:06Z",
-      "last_seen": "2026-11-28T15:00:58Z",
+      "last_seen": "2026-11-28T23:20:30Z",
       "location": "Miami, Miami-Dade County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -68017,13 +68030,14 @@
       "url": "https://www.adzuna.com/land/ad/5949132894?se=jDI2ZPHV8RGGCOFuy44SDg&utm_medium=api&utm_source=f62da352&v=F825FA88556099AA945230AD3E4FF2A01C0603D8"
     },
     "76abc77aa5df2b5f": {
+      "closed_at": "2026-11-28T23:20:30Z",
       "company": "Family Office",
       "first_seen": "2026-11-27T01:28:19Z",
       "last_seen": "2026-11-28T15:00:58Z",
       "location": "Boston, Suffolk County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/details/5979842204?utm_medium=api&utm_source=f62da352"
     },
@@ -83462,7 +83476,7 @@
     "91d722157161001b": {
       "company": "Bode",
       "first_seen": "2026-11-26T16:21:41Z",
-      "last_seen": "2026-11-28T15:00:58Z",
+      "last_seen": "2026-11-28T23:20:30Z",
       "location": "New York, US",
       "slug": "adzuna",
       "source": "adzuna",
@@ -90549,6 +90563,17 @@
       "status": "closed",
       "title": "Chief of Staff Veterinarian",
       "url": "https://www.adzuna.com/land/ad/5980847354?se=_ja3pHzq8RGvOb1av8NgRw&utm_medium=api&utm_source=f62da352&v=89C1444CA1C3898C83DA2692ABB52AEB6F848693"
+    },
+    "9e157eed25d65383": {
+      "company": "Allergan Aesthetics",
+      "first_seen": "2026-11-28T23:20:30Z",
+      "last_seen": "2026-11-28T23:20:30Z",
+      "location": "Irvine, Orange County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Associate Director, Strategy and Operations (Chief of Staff) Irvine, CA",
+      "url": "https://www.adzuna.com/land/ad/5982004894?se=QuFkV4Lr8RGa-evokwWSHw&utm_medium=api&utm_source=f62da352&v=8287B3C2D3EF0123A4ACEC52F0E3ED9AE99C1D57"
     },
     "9e163739f4f89b53": {
       "closed_at": "2026-09-24T16:28:56Z",
@@ -99277,7 +99302,7 @@
     "ace7c8e96f1c1baa": {
       "company": "Sila",
       "first_seen": "2026-11-27T16:07:06Z",
-      "last_seen": "2026-11-28T15:00:58Z",
+      "last_seen": "2026-11-28T23:20:30Z",
       "location": "Alameda, Alameda County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -100344,7 +100369,7 @@
     "aebbc99624bbf0ff": {
       "company": "Jones Center for Families Inc.",
       "first_seen": "2026-11-27T01:28:19Z",
-      "last_seen": "2026-11-28T15:00:58Z",
+      "last_seen": "2026-11-28T23:20:30Z",
       "location": "Tontitown, Washington County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -101387,7 +101412,7 @@
     "b0d2acf95f79cca2": {
       "company": "Banfield Pet Hospital",
       "first_seen": "2026-11-28T01:03:45Z",
-      "last_seen": "2026-11-28T15:00:58Z",
+      "last_seen": "2026-11-28T23:20:30Z",
       "location": "Torrance, Los Angeles County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -103774,7 +103799,7 @@
     "b4948e407df44c98": {
       "company": "TE Connectivity",
       "first_seen": "2026-11-27T16:07:06Z",
-      "last_seen": "2026-11-28T15:00:58Z",
+      "last_seen": "2026-11-28T23:20:30Z",
       "location": "Royalton, Dauphin County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -103949,6 +103974,17 @@
       "status": "closed",
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5924956672?se=FursGJrG8RGWsPUaVM20eg&utm_medium=api&utm_source=f62da352&v=9509822FA2853485CA8ABFDBDB49ED92F5DE4FDC"
+    },
+    "b4f838b7b8266dd8": {
+      "company": "The Clearing House",
+      "first_seen": "2026-11-28T23:20:30Z",
+      "last_seen": "2026-11-28T23:20:30Z",
+      "location": "Lower Manhattan, Manhattan",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff Office Intern",
+      "url": "https://www.adzuna.com/land/ad/5980584187?se=vJJgWILr8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=f62da352&v=8B81A119CE24F0009C8F677E685A749603C6EEBF"
     },
     "b4fa8f0a34509cca": {
       "closed_at": "2026-11-12T23:11:55Z",
@@ -104913,7 +104949,7 @@
     "b67a13c72bf3ead2": {
       "company": "Banfield Pet Hospital",
       "first_seen": "2026-11-28T01:03:45Z",
-      "last_seen": "2026-11-28T15:00:58Z",
+      "last_seen": "2026-11-28T23:20:30Z",
       "location": "Canyon Country, Los Angeles County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -105596,7 +105632,7 @@
     "b785816d7ff76619": {
       "company": "Northrop Grumman",
       "first_seen": "2026-11-28T01:03:45Z",
-      "last_seen": "2026-11-28T15:00:58Z",
+      "last_seen": "2026-11-28T23:20:30Z",
       "location": "Sunnyvale, Santa Clara County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -108019,7 +108055,7 @@
     "bbd386842e4d0314": {
       "company": "PayTech Trust",
       "first_seen": "2026-11-26T16:21:41Z",
-      "last_seen": "2026-11-28T15:00:58Z",
+      "last_seen": "2026-11-28T23:20:30Z",
       "location": "US",
       "slug": "adzuna",
       "source": "adzuna",
@@ -108054,7 +108090,7 @@
     "bbf29f0129713777": {
       "company": "Big Brother Big Sister Miami",
       "first_seen": "2026-11-26T16:21:41Z",
-      "last_seen": "2026-11-28T15:00:58Z",
+      "last_seen": "2026-11-28T23:20:30Z",
       "location": "West Miami, Miami-Dade County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -111761,7 +111797,7 @@
     "c1d8e1fb9f07ba39": {
       "company": "Insight Global",
       "first_seen": "2026-11-26T16:21:41Z",
-      "last_seen": "2026-11-28T15:00:58Z",
+      "last_seen": "2026-11-28T23:20:30Z",
       "location": "Chicago, Cook County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -113210,14 +113246,13 @@
       "url": "https://www.adzuna.com/land/ad/5961058837?se=ullyZdTd8RGAkYfgqEGHtA&utm_medium=api&utm_source=f62da352&v=96672A349DC3107193E1DEA83FE2B81AB1B4C074"
     },
     "c479a45d62317b54": {
-      "closed_at": "2026-11-28T15:00:58Z",
       "company": "Boeing",
       "first_seen": "2026-11-28T01:03:45Z",
-      "last_seen": "2026-11-28T01:03:45Z",
+      "last_seen": "2026-11-28T23:20:30Z",
       "location": "Ridley Park, Delaware County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "closed",
+      "status": "active",
       "title": "Business Operations Leader/Chief of Staff \u2013 Senior Manager",
       "url": "https://www.adzuna.com/details/5981042445?utm_medium=api&utm_source=f62da352"
     },
@@ -115082,13 +115117,14 @@
       "url": "https://www.adzuna.com/land/ad/5963684099?se=fPj6fu7e8RG0NsbUZx0nZA&utm_medium=api&utm_source=f62da352&v=1DEF7D4EAF7FA43532E1C9278E631AEA61C5279A"
     },
     "c773374d2e775be9": {
+      "closed_at": "2026-11-28T23:20:30Z",
       "company": "Cloudflare",
       "first_seen": "2026-11-27T16:07:06Z",
       "last_seen": "2026-11-28T15:00:58Z",
       "location": "San Francisco, California",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff, ETI",
       "url": "https://www.adzuna.com/details/5980834523?utm_medium=api&utm_source=f62da352"
     },
@@ -127551,7 +127587,7 @@
     "dd61d68e373aa241": {
       "company": "Beacon Hill Staffing Group",
       "first_seen": "2026-11-28T15:00:58Z",
-      "last_seen": "2026-11-28T15:00:58Z",
+      "last_seen": "2026-11-28T23:20:30Z",
       "location": "Boston, Suffolk County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -127728,13 +127764,14 @@
       "url": "https://www.adzuna.com/land/ad/5933211837?se=MHGJWAjM8RGDdvJW8eCByg&utm_medium=api&utm_source=f62da352&v=843E24260857CADAF665A4A4175D805434818ECC"
     },
     "ddb10c247cb53272": {
+      "closed_at": "2026-11-28T23:20:30Z",
       "company": "Hewlett Packard Enterprise",
       "first_seen": "2026-11-28T15:00:58Z",
       "last_seen": "2026-11-28T15:00:58Z",
       "location": "Andover, Essex County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Sr. Director, Chief of Staff for Hybrid Cloud COO",
       "url": "https://www.adzuna.com/details/5980239453?utm_medium=api&utm_source=f62da352"
     },
@@ -127945,7 +127982,7 @@
     "de07a7da6674c205": {
       "company": "Replit",
       "first_seen": "2026-10-27T21:48:25Z",
-      "last_seen": "2026-11-28T15:00:58Z",
+      "last_seen": "2026-11-28T23:20:30Z",
       "location": "Foster City, CA",
       "slug": "replit",
       "source": "ashby",
@@ -131664,7 +131701,7 @@
     "e43f17e76b4ba4ee": {
       "company": "Stratom",
       "first_seen": "2026-11-27T16:07:06Z",
-      "last_seen": "2026-11-28T15:00:58Z",
+      "last_seen": "2026-11-28T23:20:30Z",
       "location": "Superior, Boulder County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -137192,6 +137229,17 @@
       "title": "Chief of Staff, Co-CEO",
       "url": "https://www.adzuna.com/land/ad/5905108403?se=mjMA7RW-8RGHn7x1ngUVJg&utm_medium=api&utm_source=f62da352&v=21AECFC8A960B692460036C8BF71DB59CD664309"
     },
+    "ede1d03f5709b79a": {
+      "company": "Everbold",
+      "first_seen": "2026-11-28T23:20:30Z",
+      "last_seen": "2026-11-28T23:20:30Z",
+      "location": "Bronx, New York City",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff",
+      "url": "https://www.adzuna.com/details/5981874865?utm_medium=api&utm_source=f62da352"
+    },
     "ede21dc06daea01e": {
       "closed_at": "2026-10-23T10:59:37Z",
       "company": "Oracle",
@@ -138851,7 +138899,7 @@
     "f0a133fa7d378371": {
       "company": "Cardinal Group Career",
       "first_seen": "2026-11-27T16:07:06Z",
-      "last_seen": "2026-11-28T15:00:58Z",
+      "last_seen": "2026-11-28T23:20:30Z",
       "location": "Denver, Colorado",
       "slug": "adzuna",
       "source": "adzuna",
@@ -144154,7 +144202,7 @@
     "f99adca79279d25e": {
       "company": "Santa Clara University",
       "first_seen": "2026-11-28T01:03:45Z",
-      "last_seen": "2026-11-28T15:00:58Z",
+      "last_seen": "2026-11-28T23:20:30Z",
       "location": "Santa Clara, Santa Clara County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -147907,5 +147955,5 @@
       "url": "https://www.adzuna.com/details/5816410970?utm_medium=api&utm_source=f62da352"
     }
   },
-  "last_run": "2026-11-28T15:00:58Z"
+  "last_run": "2026-11-28T23:20:30Z"
 }
