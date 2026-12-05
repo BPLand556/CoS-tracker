@@ -7391,7 +7391,7 @@
     "0c2e654d53dfc47b": {
       "company": "Oracle",
       "first_seen": "2026-12-05T15:25:04Z",
-      "last_seen": "2026-12-05T15:25:04Z",
+      "last_seen": "2026-12-05T23:49:33Z",
       "location": "Santa Clara, Santa Clara County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -13102,7 +13102,7 @@
     "1638bdd4d7825def": {
       "company": "Capital One",
       "first_seen": "2026-12-05T15:25:04Z",
-      "last_seen": "2026-12-05T15:25:04Z",
+      "last_seen": "2026-12-05T23:49:33Z",
       "location": "Tysons Corner, Fairfax County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -20793,7 +20793,7 @@
     "245846f865e99bb0": {
       "company": "Allergan Aesthetics",
       "first_seen": "2026-12-05T05:58:01Z",
-      "last_seen": "2026-12-05T15:25:04Z",
+      "last_seen": "2026-12-05T23:49:33Z",
       "location": "Irvine, Orange County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -22254,13 +22254,14 @@
       "url": "https://www.adzuna.com/land/ad/5811778418?se=3FX9InCG8RGpocN_4bcAxw&utm_medium=api&utm_source=f62da352&v=842EA6C6DABC731E081DD2C432DEEE9034332D59"
     },
     "26f2bc87e9b5fcfd": {
+      "closed_at": "2026-12-05T23:49:33Z",
       "company": "SanDisk",
       "first_seen": "2026-12-05T15:25:04Z",
       "last_seen": "2026-12-05T15:25:04Z",
       "location": "Milpitas, Santa Clara County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Director, Procurement & Logistics Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5991091171?se=xM19GcDw8RGeBt23hAuzJg&utm_medium=api&utm_source=f62da352&v=6A87B4D8BE7F0A5B3AC0DB6F9CEEB6EB660F99D1"
     },
@@ -25287,6 +25288,17 @@
       "status": "closed",
       "title": "Chief of Staff to VP, Data Center Engineering & Infrastructure",
       "url": "https://www.adzuna.com/land/ad/5850559788?se=tpfUbcWd8RGU6LIjyaRnwA&utm_medium=api&utm_source=f62da352&v=E2BD3D9A0903E33EAF73716C0B47B360C33CDC4A"
+    },
+    "2c185e9661b5d09c": {
+      "company": "Kaiser Permanente",
+      "first_seen": "2026-12-05T23:49:33Z",
+      "last_seen": "2026-12-05T23:49:33Z",
+      "location": "International, King County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff, COO and VP of Ambulatory Operations",
+      "url": "https://www.adzuna.com/land/ad/5989629580?se=-rqClgbx8RGxX6ih33Psxg&utm_medium=api&utm_source=f62da352&v=13A47DAD6D5B6E6C9BA3FC16B9335CF266886DE1"
     },
     "2c1b62daa46efa2a": {
       "closed_at": "2026-11-19T05:52:35Z",
@@ -33149,13 +33161,14 @@
       "url": "https://www.adzuna.com/land/ad/5904613231?se=PHSdLJO98RGqBJxRE4eXGQ&utm_medium=api&utm_source=f62da352&v=89C0DA9E59BA1CA04EF4F6CFFE0E8D5B00A67A92"
     },
     "3928fcb2de6819d4": {
+      "closed_at": "2026-12-05T23:49:33Z",
       "company": "Marlowe Keynes LLC",
       "first_seen": "2026-12-05T15:25:04Z",
       "last_seen": "2026-12-05T15:25:04Z",
       "location": "New York City, New York",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5990356316?se=7jVPGsDw8RGdqNtYWevSpA&utm_medium=api&utm_source=f62da352&v=4BAF223A039FA77D47EAD5E38C230FBACC60CB1A"
     },
@@ -33328,13 +33341,14 @@
       "url": "https://www.adzuna.com/details/5933229055?utm_medium=api&utm_source=f62da352"
     },
     "398251fa498fa8cb": {
+      "closed_at": "2026-12-05T23:49:33Z",
       "company": "Aonic",
       "first_seen": "2026-12-05T15:25:04Z",
       "last_seen": "2026-12-05T15:25:04Z",
       "location": "Tenderloin, San Francisco",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "AI-Native Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5989667039?se=ENcSG8Dw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=f62da352&v=AB30CAE43FB62E9BAC45796BAFFB744427F1B618"
     },
@@ -34273,6 +34287,17 @@
       "status": "closed",
       "title": "Principal Program Manager, Chief of Staff, Applied AI (Implementing Program Strategies)",
       "url": "https://www.adzuna.com/land/ad/5890080573?se=PLplVxO08RGG797_AW7uWA&utm_medium=api&utm_source=f62da352&v=757C4599F1B08152B47CB6BB092E16D248BFE309"
+    },
+    "3b05d5d326e35f60": {
+      "company": "Crusoe",
+      "first_seen": "2026-12-05T23:49:33Z",
+      "last_seen": "2026-12-05T23:49:33Z",
+      "location": "San Francisco, California",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/5991275687?se=IDWAlAbx8RGId_upcl6TPQ&utm_medium=api&utm_source=f62da352&v=832F81D216ED43592A455F42F666B58EB92BD2FD"
     },
     "3b07f78a520bdfb2": {
       "closed_at": "2026-09-17T16:13:19Z",
@@ -36039,13 +36064,14 @@
       "url": "https://www.adzuna.com/land/ad/5887565759?se=0NA7yrKy8RG26-5qCWAmWw&utm_medium=api&utm_source=f62da352&v=C3B9EEC8E8E48B13556CC400FAECE53B97015F0C"
     },
     "3e1700678945b722": {
+      "closed_at": "2026-12-05T23:49:33Z",
       "company": "Banfield Pet Hospital",
       "first_seen": "2026-12-05T15:25:04Z",
       "last_seen": "2026-12-05T15:25:04Z",
       "location": "Centennial, Arapahoe County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Area Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5991124092?se=xM19GcDw8RGeBt23hAuzJg&utm_medium=api&utm_source=f62da352&v=B307AFE96A5A1B38CFF83570EAE15DC368A6C298"
     },
@@ -39193,6 +39219,17 @@
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5874444366?se=ljhw9f-q8RGoE9oKHnKTsA&utm_medium=api&utm_source=f62da352&v=9A71B9236D16FB1779C55BAE2061B076BB8554ED"
     },
+    "42d77810e4082fd2": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-05T23:49:33Z",
+      "last_seen": "2026-12-05T23:49:33Z",
+      "location": "Tarrytown, Travis County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/details/5991318699?utm_medium=api&utm_source=f62da352"
+    },
     "42e2edd3798f3a62": {
       "closed_at": "2026-07-25T08:02:57Z",
       "company": "Raritan-Animal-Hospital",
@@ -41664,6 +41701,17 @@
       "status": "closed",
       "title": "Veterinarian - Area Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5856778123?se=VNQKD-eh8RGuQLai7eSWow&utm_medium=api&utm_source=f62da352&v=69485E88173D87D6FA389C98F5F6CF7E96CF5FA7"
+    },
+    "47652055f866d328": {
+      "company": "Lantern",
+      "first_seen": "2026-12-05T23:49:33Z",
+      "last_seen": "2026-12-05T23:49:33Z",
+      "location": "Dallas, Texas",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff to the President",
+      "url": "https://www.adzuna.com/land/ad/5991269769?se=IDWAlAbx8RGId_upcl6TPQ&utm_medium=api&utm_source=f62da352&v=5BF2CD5A38BB073861CF10210A4F624C4955061A"
     },
     "476b8d497cea1daa": {
       "closed_at": "2026-10-30T04:20:22Z",
@@ -51976,7 +52024,7 @@
     "59b08d3c6c1ea4cd": {
       "company": "Village Staffing",
       "first_seen": "2026-12-05T15:25:04Z",
-      "last_seen": "2026-12-05T15:25:04Z",
+      "last_seen": "2026-12-05T23:49:33Z",
       "location": "California, US",
       "slug": "adzuna",
       "source": "adzuna",
@@ -53975,6 +54023,17 @@
       "status": "closed",
       "title": "Special Projects Coordinator- Chief of Staff & Government Relations",
       "url": "https://www.adzuna.com/details/5850360528?utm_medium=api&utm_source=f62da352"
+    },
+    "5d4001e49e429ec9": {
+      "company": "Banfield Pet Hospital",
+      "first_seen": "2026-12-05T23:49:33Z",
+      "last_seen": "2026-12-05T23:49:33Z",
+      "location": "Centennial, Arapahoe County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Area Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/5991124092?se=IDWAlAbx8RGId_upcl6TPQ&utm_medium=api&utm_source=f62da352&v=B307AFE96A5A1B38CFF83570EAE15DC368A6C298"
     },
     "5d491d8977e43b4b": {
       "closed_at": "2026-10-13T22:16:37Z",
@@ -59100,6 +59159,17 @@
       "title": "Veterinarian - Area Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5903000077?se=9P-T5k-88RGcn96iDKHEww&utm_medium=api&utm_source=f62da352&v=5699EA8498D357BA1F54107AB07A21EAC3F4381D"
     },
+    "65da79ac7b3570af": {
+      "company": "Marlowe Keynes LLC",
+      "first_seen": "2026-12-05T23:49:33Z",
+      "last_seen": "2026-12-05T23:49:33Z",
+      "location": "New York City, New York",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/5990356316?se=SCCFlQbx8RGId_upcl6TPQ&utm_medium=api&utm_source=f62da352&v=4BAF223A039FA77D47EAD5E38C230FBACC60CB1A"
+    },
     "65e2b17008493ddb": {
       "closed_at": "2026-08-03T19:26:43Z",
       "company": "Enterpret",
@@ -59931,7 +60001,7 @@
     "67a301fb6b1fea75": {
       "company": "Marlene Meyerson JCC Manhattan",
       "first_seen": "2026-12-05T15:25:04Z",
-      "last_seen": "2026-12-05T15:25:04Z",
+      "last_seen": "2026-12-05T23:49:33Z",
       "location": "Upper West Side, Manhattan",
       "slug": "adzuna",
       "source": "adzuna",
@@ -66662,7 +66732,7 @@
     "7347fdd3bf2213a7": {
       "company": "Hammer Media",
       "first_seen": "2026-12-05T05:58:01Z",
-      "last_seen": "2026-12-05T15:25:04Z",
+      "last_seen": "2026-12-05T23:49:33Z",
       "location": "Austin, Travis County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -71507,13 +71577,14 @@
       "url": "https://www.adzuna.com/land/ad/5892727702?se=avXz3qC28RGjqu5Ss8zciw&utm_medium=api&utm_source=f62da352&v=5AB549F71498412F1B761D178C768F91E8465E79"
     },
     "7bc50a5b377d7aef": {
+      "closed_at": "2026-12-05T23:49:33Z",
       "company": "TetraScience",
       "first_seen": "2026-12-05T15:25:04Z",
       "last_seen": "2026-12-05T15:25:04Z",
       "location": "Boston, Suffolk County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff to the CEO",
       "url": "https://www.adzuna.com/land/ad/5990377933?se=7jVPGsDw8RGdqNtYWevSpA&utm_medium=api&utm_source=f62da352&v=46B86FE5C852F1FA87B1DDB389A829150938E391"
     },
@@ -75216,7 +75287,7 @@
     "829c601198bf884c": {
       "company": "Commonwealth of Pennsylvania",
       "first_seen": "2026-12-05T15:25:04Z",
-      "last_seen": "2026-12-05T15:25:04Z",
+      "last_seen": "2026-12-05T23:49:33Z",
       "location": "West End, Dauphin County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -78501,13 +78572,14 @@
       "url": "https://www.adzuna.com/land/ad/5898771170?se=CpKlZlq58RGGQ9u1mQKVdw&utm_medium=api&utm_source=f62da352&v=FF83423CDC45E83E3FA6BFD5049FBDAD10EA4C03"
     },
     "87e41d6bb1b8625a": {
+      "closed_at": "2026-12-05T23:49:33Z",
       "company": "Kaiser Permanente",
       "first_seen": "2026-12-05T15:25:04Z",
       "last_seen": "2026-12-05T15:25:04Z",
       "location": "International, King County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff, COO and VP of Ambulatory Operations",
       "url": "https://www.adzuna.com/land/ad/5989629580?se=ENcSG8Dw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=f62da352&v=13A47DAD6D5B6E6C9BA3FC16B9335CF266886DE1"
     },
@@ -81850,7 +81922,7 @@
     "8db70ba23218538a": {
       "company": "Altais Health Solutions",
       "first_seen": "2026-12-04T20:17:12Z",
-      "last_seen": "2026-12-05T15:25:04Z",
+      "last_seen": "2026-12-05T23:49:33Z",
       "location": "US",
       "slug": "adzuna",
       "source": "adzuna",
@@ -86001,7 +86073,7 @@
     "94aa113bc80c7ddd": {
       "company": "Conga",
       "first_seen": "2026-12-05T15:25:04Z",
-      "last_seen": "2026-12-05T15:25:04Z",
+      "last_seen": "2026-12-05T23:49:33Z",
       "location": "US",
       "slug": "adzuna",
       "source": "adzuna",
@@ -89308,6 +89380,17 @@
       "status": "closed",
       "title": "Chief of Staff, Science",
       "url": "https://www.adzuna.com/land/ad/5932928332?se=ZmaNCGvL8RGjutuTSb6jOA&utm_medium=api&utm_source=f62da352&v=90ADFB25F09D59331834C31248A0D87C750E6639"
+    },
+    "9ac6ddf2e43e9fb4": {
+      "company": "SanDisk",
+      "first_seen": "2026-12-05T23:49:33Z",
+      "last_seen": "2026-12-05T23:49:33Z",
+      "location": "Milpitas, Santa Clara County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director, Procurement & Logistics Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/5991091171?se=IDWAlAbx8RGId_upcl6TPQ&utm_medium=api&utm_source=f62da352&v=6A87B4D8BE7F0A5B3AC0DB6F9CEEB6EB660F99D1"
     },
     "9ac9bb07c86c33ea": {
       "closed_at": "2026-10-21T03:16:33Z",
@@ -94688,7 +94771,7 @@
     "a376486084b0043e": {
       "company": "Scale AI",
       "first_seen": "2026-12-02T01:09:47Z",
-      "last_seen": "2026-12-05T15:25:04Z",
+      "last_seen": "2026-12-05T23:49:33Z",
       "location": "San Francisco, CA",
       "slug": "scaleai",
       "source": "greenhouse",
@@ -95739,6 +95822,17 @@
       "status": "closed",
       "title": "Area Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5967382385?se=gi4No5vi8RG6_8X6c14vlA&utm_medium=api&utm_source=f62da352&v=B2574F17F4808BCBFEE5E29F1D6F7BE6B5781B9A"
+    },
+    "a55d20d8f95d301f": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-05T23:49:33Z",
+      "last_seen": "2026-12-05T23:49:33Z",
+      "location": "Concord, Merrimack County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5991313901?se=IDWAlAbx8RGId_upcl6TPQ&utm_medium=api&utm_source=f62da352&v=DAD42E593C40DA6DA03E3EED9B9EFED88B00B0D3"
     },
     "a55d6ffeefceabef": {
       "closed_at": "2026-08-12T07:20:22Z",
@@ -106828,6 +106922,17 @@
       "title": "Chief of Staff to VP, Data Center Engineering & Infrastructure",
       "url": "https://www.adzuna.com/land/ad/5850439443?se=3pFWPCud8RGhArhxtbtVlg&utm_medium=api&utm_source=f62da352&v=1455D9050E5BC9F197A13AACB6A75F7E7E518DF2"
     },
+    "b8320a8566eeb619": {
+      "company": "Oracle",
+      "first_seen": "2026-12-05T23:49:33Z",
+      "last_seen": "2026-12-05T23:49:33Z",
+      "location": "Holy, Santa Clara County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Program Management Director - Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/5991090037?se=IDWAlAbx8RGId_upcl6TPQ&utm_medium=api&utm_source=f62da352&v=44C358E021A9CEB9B5D6B7BCA41C215E58B0D6D2"
+    },
     "b83648ec82f1a80a": {
       "closed_at": "2026-10-09T04:31:44Z",
       "company": "Lumen",
@@ -107105,13 +107210,14 @@
       "url": "https://www.adzuna.com/land/ad/5927287928?se=-IowpOzH8RGzTbLyus6u7g&utm_medium=api&utm_source=f62da352&v=F93738CFA391514F64F50FF6B9805541398E576D"
     },
     "b8ae151bda63a130": {
+      "closed_at": "2026-12-05T23:49:33Z",
       "company": "Veriswap",
       "first_seen": "2026-12-05T15:25:04Z",
       "last_seen": "2026-12-05T15:25:04Z",
       "location": "New York City, New York",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5990394094?se=7jVPGsDw8RGdqNtYWevSpA&utm_medium=api&utm_source=f62da352&v=DB363F67495EE1D3975B357B3308B381EAE26A2C"
     },
@@ -107452,13 +107558,14 @@
       "url": "https://www.adzuna.com/land/ad/5937854299?se=BukKwpDO8RGiY7N8xe78DA&utm_medium=api&utm_source=f62da352&v=A82FCB5A792FB32ED30A07FD029AF31829A8F9AE"
     },
     "b9452d7a169949b3": {
+      "closed_at": "2026-12-05T23:49:33Z",
       "company": "On Time Hire",
       "first_seen": "2026-12-05T15:25:04Z",
       "last_seen": "2026-12-05T15:25:04Z",
       "location": "Chicago, Cook County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Area Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5990358009?se=7jVPGsDw8RGdqNtYWevSpA&utm_medium=api&utm_source=f62da352&v=0FB9ED7796C84182A35CEC04077A9ED2176D3447"
     },
@@ -107669,7 +107776,7 @@
     "b99ef80cc4ac1f2b": {
       "company": "Orion Placement",
       "first_seen": "2026-12-04T20:17:12Z",
-      "last_seen": "2026-12-05T15:25:04Z",
+      "last_seen": "2026-12-05T23:49:33Z",
       "location": "New York City, New York",
       "slug": "adzuna",
       "source": "adzuna",
@@ -109744,7 +109851,7 @@
     "bcf5764e1d8c08bd": {
       "company": "Revantage",
       "first_seen": "2026-12-05T15:25:04Z",
-      "last_seen": "2026-12-05T15:25:04Z",
+      "last_seen": "2026-12-05T23:49:33Z",
       "location": "Dallas, Texas",
       "slug": "adzuna",
       "source": "adzuna",
@@ -119952,6 +120059,17 @@
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5844855490?se=MBkhyQea8RGUiq14ohrRew&utm_medium=api&utm_source=f62da352&v=EF71C12655727F0BA0B35C08FE983BDF1FFC7FC7"
     },
+    "ceb7479878596d19": {
+      "company": "Aonic",
+      "first_seen": "2026-12-05T23:49:33Z",
+      "last_seen": "2026-12-05T23:49:33Z",
+      "location": "Tenderloin, San Francisco",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "AI-Native Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/5989667039?se=-rqClgbx8RGxX6ih33Psxg&utm_medium=api&utm_source=f62da352&v=AB30CAE43FB62E9BAC45796BAFFB744427F1B618"
+    },
     "ceb80b89ae9e4b93": {
       "closed_at": "2026-10-05T23:43:05Z",
       "company": "Greater Mental Health of New York",
@@ -121548,6 +121666,17 @@
       "title": "Chief of Staff - Pet Healthcare",
       "url": "https://www.adzuna.com/land/ad/5908154631?se=hD4-_Ny-8RGTyvTH5qRQ7A&utm_medium=api&utm_source=f62da352&v=F12B571B9A45FFB1EB91AC2A32F4582EC1CAFAF7"
     },
+    "d155f589692bd519": {
+      "company": "University of Washington",
+      "first_seen": "2026-12-05T23:49:33Z",
+      "last_seen": "2026-12-05T23:49:33Z",
+      "location": "International, King County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Administrator and Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/5989647404?se=-rqClgbx8RGxX6ih33Psxg&utm_medium=api&utm_source=f62da352&v=9C9E6ED1F8E983B4EF219785F437F1A6F449FC0F"
+    },
     "d1596fb4b5053f0a": {
       "closed_at": "2026-07-24T08:23:51Z",
       "company": "Hunter SF",
@@ -122101,13 +122230,14 @@
       "url": "https://www.adzuna.com/land/ad/5850460258?se=CsqUvY6d8RGAqoiRcLlpzA&utm_medium=api&utm_source=f62da352&v=35B1136630C0EB71D16A4EA6F84FB528D96797E3"
     },
     "d25fe9dfa9ae511a": {
+      "closed_at": "2026-12-05T23:49:33Z",
       "company": "INDIGO BIOAUTOMATION INC",
       "first_seen": "2026-12-05T15:25:04Z",
       "last_seen": "2026-12-05T15:25:04Z",
       "location": "Carmel, Hamilton County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5990359196?se=7jVPGsDw8RGdqNtYWevSpA&utm_medium=api&utm_source=f62da352&v=EC21E5E63442517ADDF5F0223700760946DB2FEB"
     },
@@ -126074,7 +126204,7 @@
     "d925f9ed67c20ad8": {
       "company": "AI Digest",
       "first_seen": "2026-12-05T15:25:04Z",
-      "last_seen": "2026-12-05T15:25:04Z",
+      "last_seen": "2026-12-05T23:49:33Z",
       "location": "US",
       "slug": "adzuna",
       "source": "adzuna",
@@ -129037,7 +129167,7 @@
     "de07a7da6674c205": {
       "company": "Replit",
       "first_seen": "2026-10-27T21:48:25Z",
-      "last_seen": "2026-12-05T15:25:04Z",
+      "last_seen": "2026-12-05T23:49:33Z",
       "location": "Foster City, CA",
       "slug": "replit",
       "source": "ashby",
@@ -130332,7 +130462,7 @@
     "e03a2f5270bd1897": {
       "company": "Capital One",
       "first_seen": "2026-12-05T15:25:04Z",
-      "last_seen": "2026-12-05T15:25:04Z",
+      "last_seen": "2026-12-05T23:49:33Z",
       "location": "Capitol, Richmond",
       "slug": "adzuna",
       "source": "adzuna",
@@ -133053,13 +133183,14 @@
       "url": "https://www.adzuna.com/land/ad/5830444822?se=SBMEavKR8RGCBfheOeDrGw&utm_medium=api&utm_source=f62da352&v=5934593916A4DECD2F4A209BB545680896D0E333"
     },
     "e49f800bc158f076": {
+      "closed_at": "2026-12-05T23:49:33Z",
       "company": "Oracle",
       "first_seen": "2026-12-05T15:25:04Z",
       "last_seen": "2026-12-05T15:25:04Z",
       "location": "Holy, Santa Clara County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Program Management Director - Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5991090037?se=xM19GcDw8RGeBt23hAuzJg&utm_medium=api&utm_source=f62da352&v=44C358E021A9CEB9B5D6B7BCA41C215E58B0D6D2"
     },
@@ -137830,7 +137961,7 @@
     "ecc2658927f2a13b": {
       "company": "Pacific Gas And Electric Company",
       "first_seen": "2026-12-05T05:58:01Z",
-      "last_seen": "2026-12-05T15:25:04Z",
+      "last_seen": "2026-12-05T23:49:33Z",
       "location": "Oakland, Alameda County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -143779,13 +143910,14 @@
       "url": "https://www.adzuna.com/land/ad/5874229544?se=gCfqfjus8RGX79OIAGii3A&utm_medium=api&utm_source=f62da352&v=636195540DEAEAC1B00BDCED2A0B479CFBC04272"
     },
     "f70303fa1730e4e8": {
+      "closed_at": "2026-12-05T23:49:33Z",
       "company": "University of Washington",
       "first_seen": "2026-12-05T15:25:04Z",
       "last_seen": "2026-12-05T15:25:04Z",
       "location": "International, King County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Administrator and Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5989647404?se=ENcSG8Dw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=f62da352&v=9C9E6ED1F8E983B4EF219785F437F1A6F449FC0F"
     },
@@ -146658,13 +146790,14 @@
       "url": "https://www.adzuna.com/details/5860177065?utm_medium=api&utm_source=f62da352"
     },
     "fba20f5e5ca8e1a9": {
+      "closed_at": "2026-12-05T23:49:33Z",
       "company": "Convergent Research",
       "first_seen": "2026-12-05T15:25:04Z",
       "last_seen": "2026-12-05T15:25:04Z",
       "location": "Berkeley, Alameda County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Oath Technologies - Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5990382356?se=7jVPGsDw8RGdqNtYWevSpA&utm_medium=api&utm_source=f62da352&v=AEC9D7ABCAC922F2ED70C5D37195CE4B2438BD00"
     },
@@ -149201,5 +149334,5 @@
       "url": "https://www.adzuna.com/details/5816410970?utm_medium=api&utm_source=f62da352"
     }
   },
-  "last_run": "2026-12-05T15:25:04Z"
+  "last_run": "2026-12-05T23:49:33Z"
 }
