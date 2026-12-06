@@ -7391,7 +7391,7 @@
     "0c2e654d53dfc47b": {
       "company": "Oracle",
       "first_seen": "2026-12-05T15:25:04Z",
-      "last_seen": "2026-12-06T05:46:11Z",
+      "last_seen": "2026-12-06T15:13:54Z",
       "location": "Santa Clara, Santa Clara County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -11146,7 +11146,7 @@
     "12c9c49a5196aa60": {
       "company": "Marlene Meyerson JCC Manhattan",
       "first_seen": "2026-12-06T05:46:11Z",
-      "last_seen": "2026-12-06T05:46:11Z",
+      "last_seen": "2026-12-06T15:13:54Z",
       "location": "Upper West Side, Manhattan",
       "slug": "adzuna",
       "source": "adzuna",
@@ -12259,13 +12259,14 @@
       "url": "https://www.adzuna.com/land/ad/5803643537?se=KqdXneKB8RGaN9WsQAuM2w&utm_medium=api&utm_source=f62da352&v=0E4E4D4D464C56CF5CFF844432B75DAE97AA18C4"
     },
     "14d49438e8e2b2f0": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "Banfield Pet Hospital",
       "first_seen": "2026-12-06T05:46:11Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "Centennial, Arapahoe County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Area Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5991124092?se=wlPOYjjx8RG3zo2Wc8QtQQ&utm_medium=api&utm_source=f62da352&v=B307AFE96A5A1B38CFF83570EAE15DC368A6C298"
     },
@@ -13122,13 +13123,14 @@
       "url": "https://www.adzuna.com/land/ad/5927258910?se=hkJ0kxTI8RGx_ZfBF2hE-w&utm_medium=api&utm_source=f62da352&v=222A9E38B06E2318A4ADED5A2CB8BBD7D0797671"
     },
     "1638bdd4d7825def": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "Capital One",
       "first_seen": "2026-12-05T15:25:04Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "Tysons Corner, Fairfax County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Sr. Administrative Assistant - Retail Bank, Chief of Staff",
       "url": "https://www.adzuna.com/details/5991067473?utm_medium=api&utm_source=f62da352"
     },
@@ -15041,13 +15043,14 @@
       "url": "https://www.adzuna.com/land/ad/5920152181?se=Fv9cnt3D8RGRyaD3pKkOOg&utm_medium=api&utm_source=f62da352&v=999B4CBB342B62F5A01B233DD8613959FD65CE89"
     },
     "19e659d5ed7ef28e": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "SanDisk",
       "first_seen": "2026-12-06T05:46:11Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "Milpitas, Santa Clara County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Director, Procurement & Logistics Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5991091171?se=wlPOYjjx8RG3zo2Wc8QtQQ&utm_medium=api&utm_source=f62da352&v=6A87B4D8BE7F0A5B3AC0DB6F9CEEB6EB660F99D1"
     },
@@ -18855,6 +18858,17 @@
       "title": "Associate Chief of Staff (Primary Care)",
       "url": "https://www.adzuna.com/land/ad/5972177409?se=CrugzHfk8RGxFJ2qbXBvog&utm_medium=api&utm_source=f62da352&v=C678ED31A12D77A5B498E4B28F905AF63308B7D1"
     },
+    "20eb264710b9b029": {
+      "company": "Denver Botanic Gardens",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Glendale, Denver",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Vice President and Chief of Staff",
+      "url": "https://www.adzuna.com/details/5992318769?utm_medium=api&utm_source=f62da352"
+    },
     "20ec7596e4f4d966": {
       "closed_at": "2026-08-27T21:43:39Z",
       "company": "The Cigna Group",
@@ -20824,13 +20838,14 @@
       "url": "https://www.adzuna.com/land/ad/5815899410?se=KqlvpGSJ8RG3tOkLR0Zx3w&utm_medium=api&utm_source=f62da352&v=66BB92DA0851D565009A8CF56224D1FDB651A8C4"
     },
     "245846f865e99bb0": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "Allergan Aesthetics",
       "first_seen": "2026-12-05T05:58:01Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "Irvine, Orange County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Associate Director, Strategy and Operations (Chief of Staff) Irvine, CA",
       "url": "https://www.adzuna.com/details/5990163582?utm_medium=api&utm_source=f62da352"
     },
@@ -21229,6 +21244,17 @@
       "status": "closed",
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5870049197?se=UjFJMkyo8RGditPr9QqE6w&utm_medium=api&utm_source=f62da352&v=570A7C9A4D34D69D65301C4CE19D9C44075D72AB"
+    },
+    "25373cda4bced6c3": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Scottsdale, Maricopa County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992385489?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=CE162FE22A4B6F3953F6A22A33D997AD64AA7B5C"
     },
     "253857878d7b3ab2": {
       "closed_at": "2026-10-11T12:05:12Z",
@@ -22323,13 +22349,14 @@
       "url": "https://www.adzuna.com/details/5805722223?utm_medium=api&utm_source=f62da352"
     },
     "2700d8934d225bdf": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "Way",
       "first_seen": "2026-12-06T05:46:11Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "Austin, Travis County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5991865849?se=rNrRYTjx8RGsbbnCO4WJmg&utm_medium=api&utm_source=f62da352&v=CA29D5F1C53B6EF1DC3839B0E045F050AE5E91A3"
     },
@@ -24001,6 +24028,17 @@
       "title": "Chief of Staff - Commercial Strategy",
       "url": "https://www.adzuna.com/details/5852099772?utm_medium=api&utm_source=f62da352"
     },
+    "29ad330ba0630d5d": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Scottsdale, Maricopa County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/details/5992251588?utm_medium=api&utm_source=f62da352"
+    },
     "29bdf9f11d28a6c3": {
       "closed_at": "2026-09-08T10:33:21Z",
       "company": "Flourish Health",
@@ -24600,6 +24638,17 @@
       "status": "closed",
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5927276320?se=hkJ0kxTI8RGx_ZfBF2hE-w&utm_medium=api&utm_source=f62da352&v=206F4BB4B3BFEF8705E9FDF233B9170FAD9D7DFB"
+    },
+    "2acfcd057376a916": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Baton Rouge, East Baton Rouge Parish",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992381114?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=A52B5546D6A392F2006FFFD454D96271BDED0950"
     },
     "2ad48dbcf04be9ba": {
       "closed_at": "2026-08-01T08:16:04Z",
@@ -26736,6 +26785,17 @@
       "status": "closed",
       "title": "Chief of Staff, CTO",
       "url": "https://www.adzuna.com/land/ad/5971648857?se=vqe4zXfk8RGAvJnbPgF_oA&utm_medium=api&utm_source=f62da352&v=F85A29437FD3093F7316C58C2E1A04B296BCD91B"
+    },
+    "2e5e23d410aeae5c": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Madison, Dane County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992391273?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=7B99B4F23C60872ECCFD2192F90F691AE2A63DA1"
     },
     "2e6afadfc1dc9330": {
       "closed_at": "2026-08-17T18:35:00Z",
@@ -30109,6 +30169,17 @@
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5957672004?se=suhPTCzb8RGc0KmzeVbbNw&utm_medium=api&utm_source=f62da352&v=02B47FE263CBFF04DE29F98C9284B04B5DD07128"
     },
+    "33f293201856382b": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Ny State Campus, Albany County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992410812?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=28C9F47D6AAE8D003DDDE12B66C1177262D853CC"
+    },
     "33f5c76b360adc56": {
       "closed_at": "2026-10-23T20:58:03Z",
       "company": "Sidekick Partners",
@@ -31190,13 +31261,14 @@
       "url": "https://www.adzuna.com/land/ad/5850458206?se=UCPXj12d8RGRe8MKeLiBPg&utm_medium=api&utm_source=f62da352&v=F9F7D49015C45CE4B142FB7E7C8422586AE5115D"
     },
     "35bfaf563ab55eb3": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "Oracle",
       "first_seen": "2026-12-06T05:46:11Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "Holy, Santa Clara County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Program Management Director - Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5991090037?se=wlPOYjjx8RG3zo2Wc8QtQQ&utm_medium=api&utm_source=f62da352&v=44C358E021A9CEB9B5D6B7BCA41C215E58B0D6D2"
     },
@@ -31595,6 +31667,17 @@
       "status": "closed",
       "title": "Chief of Staff (Onsite - Chicago Office) (Chicago)",
       "url": "https://www.adzuna.com/land/ad/5825811744?se=ZtjfLaWO8RG8JMyxbRrc7Q&utm_medium=api&utm_source=f62da352&v=7418E3CCD87F4437405146E7223911E97BF01966"
+    },
+    "36a01bbdb2e7835c": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Capitol, Richmond",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/details/5992323088?utm_medium=api&utm_source=f62da352"
     },
     "36a1d9f10c1e1b03": {
       "closed_at": "2026-08-04T02:13:33Z",
@@ -32676,6 +32759,17 @@
       "title": "Associate Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5939100172?se=3qkT-ZPP8RG0GownEE_3tg&utm_medium=api&utm_source=f62da352&v=9605761D08310BDBDC64D45E272FD444D7A6700F"
     },
+    "383ec037377674ad": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Charleston, Kanawha County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992370657?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=56C37C2290418F7E507412DCCF7D098A43AA2F50"
+    },
     "383fc6e34cd6d906": {
       "closed_at": "2026-09-18T15:48:13Z",
       "company": "Oracle",
@@ -33541,13 +33635,14 @@
       "url": "https://www.adzuna.com/land/ad/5876206699?se=YC8guGas8RGjqK5wR4_nyg&utm_medium=api&utm_source=f62da352&v=BEBE05AEBF10E40338C02DBFD159855F80FF4893"
     },
     "39dd962fe1535a5c": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "Warren Whitney",
       "first_seen": "2026-12-06T05:46:11Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "Richmond, Richmond County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff and Secretary of Convention",
       "url": "https://www.adzuna.com/land/ad/5991867463?se=rNrRYTjx8RGsbbnCO4WJmg&utm_medium=api&utm_source=f62da352&v=F12BC61BE0C75B76D35FC0F00FDCD0A773A27F07"
     },
@@ -35076,15 +35171,27 @@
       "url": "https://www.adzuna.com/details/5854662413?utm_medium=api&utm_source=f62da352"
     },
     "3c3b25dcb7cc41e2": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "CVS Health",
       "first_seen": "2026-12-06T05:46:11Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "Augusta, Kennebec County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Director Strategic Operations & Chief of Staff - HR Technology",
       "url": "https://www.adzuna.com/land/ad/5991930583?se=rNrRYTjx8RGsbbnCO4WJmg&utm_medium=api&utm_source=f62da352&v=9C9A89C5D3E082FF23E42A1FC6F3482039ECF12C"
+    },
+    "3c4ae1ea82dcb272": {
+      "company": "Warren Whitney",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Richmond, Richmond County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff and Secretary of Convention",
+      "url": "https://www.adzuna.com/land/ad/5991867463?se=yKIRsofx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=F12BC61BE0C75B76D35FC0F00FDCD0A773A27F07"
     },
     "3c5338da40c90a0c": {
       "closed_at": "2026-09-09T03:01:29Z",
@@ -35291,13 +35398,14 @@
       "url": "https://www.adzuna.com/land/ad/5884883566?se=3vGZcRCy8RGPhZDySvILTw&utm_medium=api&utm_source=f62da352&v=3FF647424EC8017906829396685E5B91F20F0A55"
     },
     "3c9ca47f93e8defc": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "Hire Point Recruiting",
       "first_seen": "2026-12-06T05:46:11Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "New York City, New York",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief Of Staff",
       "url": "https://www.adzuna.com/land/ad/5991868877?se=rNrRYTjx8RGsbbnCO4WJmg&utm_medium=api&utm_source=f62da352&v=5BED6CFF143A4B3576A8207F80BB4FB455CABABB"
     },
@@ -36465,6 +36573,17 @@
       "title": "Chief of Staff & Strategic Operations",
       "url": "https://www.adzuna.com/land/ad/5944064629?se=2nTU7sfS8RG6zOi37PL_Zg&utm_medium=api&utm_source=f62da352&v=FA14C863E01B86F3A965EA24FCE4EAF7CAF55099"
     },
+    "3e8160407693ccc1": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Bismarck, Burleigh County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5991964576?se=yKIRsofx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=E65C6C8726672361B0F907A73FCAC01CD6454762"
+    },
     "3e8954bef695704c": {
       "closed_at": "2026-08-30T20:31:58Z",
       "company": "Indeed",
@@ -37052,6 +37171,17 @@
       "status": "closed",
       "title": "Veterinarian - Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5961059038?se=WrKuEYrd8RGO08P2w8KR3g&utm_medium=api&utm_source=f62da352&v=BC07E0620A5D1B4AC8264A9E1C09817BB23EAF75"
+    },
+    "3f6ac1fa533dd81b": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Boston, Suffolk County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992392387?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=AC5D08E7123CCAC24F8589DC066A6C8764B05DE9"
     },
     "3f6e9ff60f064045": {
       "closed_at": "2026-07-24T02:28:17Z",
@@ -39312,7 +39442,7 @@
     "42d77810e4082fd2": {
       "company": "CVS Health",
       "first_seen": "2026-12-05T23:49:33Z",
-      "last_seen": "2026-12-06T05:46:11Z",
+      "last_seen": "2026-12-06T15:13:54Z",
       "location": "Tarrytown, Travis County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -42225,13 +42355,14 @@
       "url": "https://www.adzuna.com/land/ad/5835882829?se=VqzTmyOV8RGI3JXz7KkMuA&utm_medium=api&utm_source=f62da352&v=66DBE7CDD1EC5E23A2E03378E7C8D39C6F308FDF"
     },
     "4815e11c8e7cb382": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "Raydar",
       "first_seen": "2026-12-06T05:46:11Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "San Francisco, California",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5991892063?se=rNrRYTjx8RGsbbnCO4WJmg&utm_medium=api&utm_source=f62da352&v=10304B01808FB66CDD89129F13C8800F2E656668"
     },
@@ -43542,6 +43673,17 @@
       "status": "closed",
       "title": "Chief of Staff - AVP",
       "url": "https://www.adzuna.com/land/ad/5823867869?se=jox5MKWO8RG8JMyxbRrc7Q&utm_medium=api&utm_source=f62da352&v=9267BB4BD143AEDD65FFB68030C514DB7D16C28F"
+    },
+    "4a43d8c1e16dea48": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Topeka, Shawnee County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992377865?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=D43B96FE0B0B840D2D594529AF9D44FEDA36352E"
     },
     "4a46ae12b9d480d5": {
       "closed_at": "2026-07-31T08:45:43Z",
@@ -47875,6 +48017,17 @@
       "title": "Head of Global Customer Operations Strategy & Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5895120891?se=nue4-8S38RGu6_LrFdMpxQ&utm_medium=api&utm_source=f62da352&v=7E262EB4BEB14FEDBC8FE160EA8F8B153E108326"
     },
+    "51cc12f7a2acd506": {
+      "company": "Samsung Research America",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Mountain View, Santa Clara County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff, Strategic Engagements",
+      "url": "https://www.adzuna.com/details/5992271437?utm_medium=api&utm_source=f62da352"
+    },
     "51e42ff9e7f7d39b": {
       "closed_at": "2026-09-02T02:49:30Z",
       "company": "Medical Management International, Inc.",
@@ -48174,6 +48327,17 @@
       "status": "closed",
       "title": "Chief of Staff to the CEO",
       "url": "https://www.adzuna.com/land/ad/5865131503?se=FjWdKkSm8RGQ7M7zg-g2dQ&utm_medium=api&utm_source=f62da352&v=1CDC31DA33CA80947F2A613D8B1AF3F272B8721B"
+    },
+    "525282c08b2b472f": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Sacramento, Sacramento County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992339584?se=yKIRsofx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=FDFECD6E8A3991B775C12A0B2F6C485C1AC286A1"
     },
     "5253d26ea9d0bf70": {
       "closed_at": "2026-11-13T13:54:02Z",
@@ -50587,6 +50751,17 @@
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5870040920?se=UjFJMkyo8RGditPr9QqE6w&utm_medium=api&utm_source=f62da352&v=D8CFD7115CA775B53D2AD7FEEDDB0472AECB9DBB"
     },
+    "5668536b5eb7afc0": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Cammack Village, Pulaski County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992372470?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=EC959D7036185DA6F33010EFAEBD96E3B114E6A9"
+    },
     "56696252d01bab80": {
       "closed_at": "2026-10-25T15:31:46Z",
       "company": "Beau Dietl & Associates",
@@ -52124,13 +52299,14 @@
       "url": "https://www.adzuna.com/land/ad/5934672593?se=JolEK8vM8RGK9qbcmVZkaw&utm_medium=api&utm_source=f62da352&v=4717086C042721A0CC35E2D2E526B03E1D731936"
     },
     "59b08d3c6c1ea4cd": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "Village Staffing",
       "first_seen": "2026-12-05T15:25:04Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "California, US",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff \u2014 San Francisco, California",
       "url": "https://www.adzuna.com/details/5991029079?utm_medium=api&utm_source=f62da352"
     },
@@ -55542,6 +55718,17 @@
       "title": "Chief of Staff & Strategy Executive",
       "url": "https://www.adzuna.com/land/ad/5809398493?se=GDkh5jiF8RG974pouqc-_w&utm_medium=api&utm_source=f62da352&v=FDCDC7D507BC8F94293106021CE54BBF3B2038D9"
     },
+    "5f8d5e8f45d33e1a": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Oklahoma City, Oklahoma County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992381808?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=7FB46452E7C7F7C1D1719C06F9A71DB79EE9F175"
+    },
     "5f92ff1c44433035": {
       "closed_at": "2026-09-21T18:08:11Z",
       "company": "Western Digital",
@@ -57329,6 +57516,17 @@
       "status": "closed",
       "title": "Director, Chief of Staff, Office of the CTO",
       "url": "https://www.adzuna.com/details/5881846964?utm_medium=api&utm_source=f62da352"
+    },
+    "623503595384f694": {
+      "company": "Microsoft",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Redmond, King County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief Of Staff",
+      "url": "https://www.adzuna.com/details/5992087602?utm_medium=api&utm_source=f62da352"
     },
     "6236c38d3f550b38": {
       "closed_at": "2026-10-21T11:09:05Z",
@@ -60105,7 +60303,7 @@
     "67a301fb6b1fea75": {
       "company": "Marlene Meyerson JCC Manhattan",
       "first_seen": "2026-12-05T15:25:04Z",
-      "last_seen": "2026-12-06T05:46:11Z",
+      "last_seen": "2026-12-06T15:13:54Z",
       "location": "Upper West Side, Manhattan",
       "slug": "adzuna",
       "source": "adzuna",
@@ -60640,6 +60838,17 @@
       "status": "closed",
       "title": "Director, Chief of Staff - Enterprise Finance Planning",
       "url": "https://www.adzuna.com/land/ad/5918422729?se=lFxcpNDC8RGp6sQHXsfIkw&utm_medium=api&utm_source=f62da352&v=F9ED5965A6769237AE726ED6AE0B603BC2418524"
+    },
+    "68aeeb0950279bb7": {
+      "company": "Banfield Pet Hospital",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Centennial, Arapahoe County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Area Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/5991124092?se=sIfksofx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=f62da352&v=B307AFE96A5A1B38CFF83570EAE15DC368A6C298"
     },
     "68c0bc14e2dc644f": {
       "closed_at": "2026-09-18T03:09:03Z",
@@ -61469,6 +61678,17 @@
       "title": "Strategy and Operations Principal Lead, GBO Chief of Staff Team",
       "url": "https://www.adzuna.com/land/ad/5958222284?se=ivvvohHd8RGpyocehqrolw&utm_medium=api&utm_source=f62da352&v=073C1AB5A620CE6AA9F60CBFBC7AD00C74ED04DB"
     },
+    "6a1eb5c7eac36a47": {
+      "company": "SanDisk",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Milpitas, Santa Clara County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director, Procurement & Logistics Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/5991091171?se=sIfksofx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=f62da352&v=6A87B4D8BE7F0A5B3AC0DB6F9CEEB6EB660F99D1"
+    },
     "6a332cdf6a66784c": {
       "closed_at": "2026-10-20T16:20:01Z",
       "company": "United Water Restoration Group of So. FL., Inc.",
@@ -61806,13 +62026,14 @@
       "url": "https://www.adzuna.com/details/5928239763?utm_medium=api&utm_source=f62da352"
     },
     "6ab766c579c1febb": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "CVS Health",
       "first_seen": "2026-12-06T05:46:11Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "Concord, Merrimack County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Director Strategic Operations & Chief of Staff - HR Technology",
       "url": "https://www.adzuna.com/land/ad/5991313901?se=rNrRYTjx8RGsbbnCO4WJmg&utm_medium=api&utm_source=f62da352&v=DAD42E593C40DA6DA03E3EED9B9EFED88B00B0D3"
     },
@@ -63196,6 +63417,17 @@
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/details/5937743314?utm_medium=api&utm_source=f62da352"
     },
+    "6d3a2052345196dc": {
+      "company": "Xsolla",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Los Angeles, Los Angeles County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/5991872375?se=yKIRsofx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=5B0DD91F7ABFD638754BB93CADEBCD691B0A48A1"
+    },
     "6d3d2db158515190": {
       "closed_at": "2026-09-24T16:28:56Z",
       "company": "Ford Motor Company",
@@ -64563,6 +64795,17 @@
       "status": "closed",
       "title": "Chief of Staff - Palm Beach, FL",
       "url": "https://www.adzuna.com/details/5917500427?utm_medium=api&utm_source=f62da352"
+    },
+    "6f7a901d95e64a60": {
+      "company": "JPMorganChase",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Jersey City, Hudson County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief Of Staff - Client Onboarding & Documents Engineering (C.O.D.E.)",
+      "url": "https://www.adzuna.com/land/ad/5992324456?se=yKIRsofx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=E0963969D2CF16486EA185C6CE2C7677F2D280A5"
     },
     "6f83e830db39a44d": {
       "closed_at": "2026-10-07T22:40:58Z",
@@ -66281,13 +66524,14 @@
       "url": "https://www.adzuna.com/land/ad/5963667191?se=kOAlgO7e8RGJBb5tUAlNPQ&utm_medium=api&utm_source=f62da352&v=E301A4D8B1BDA195ADFFC807514DC79805421691"
     },
     "72385b7a34100ff9": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "CVS Health",
       "first_seen": "2026-12-06T05:46:11Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "Pierre, Hughes County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Director Strategic Operations & Chief of Staff - HR Technology",
       "url": "https://www.adzuna.com/land/ad/5991964743?se=rNrRYTjx8RGsbbnCO4WJmg&utm_medium=api&utm_source=f62da352&v=1A7AB75BC05BEEE0BA643E8FF5F54A1582529218"
     },
@@ -66856,13 +67100,14 @@
       "url": "https://www.adzuna.com/land/ad/5822098767?se=gtNzQLyM8RGNzO_fQd9OLg&utm_medium=api&utm_source=f62da352&v=A239DEB41F847507B1EE2069E864C29C4353694B"
     },
     "7347fdd3bf2213a7": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "Hammer Media",
       "first_seen": "2026-12-05T05:58:01Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "Austin, Travis County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff to the President",
       "url": "https://www.adzuna.com/details/5990157787?utm_medium=api&utm_source=f62da352"
     },
@@ -67345,6 +67590,17 @@
       "status": "closed",
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5884733108?se=3BTKNn2x8RGKueTDCc9nGA&utm_medium=api&utm_source=f62da352&v=14FF2DB5BAEEC3B618D9E0240CCCB347DEFC5289"
+    },
+    "73eecda5e8499bb0": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Boise, Ada County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992368692?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=6D3CA62DBDA715343B1A6050123204146167122B"
     },
     "73fd0a2baf31d8b4": {
       "closed_at": "2026-08-07T18:52:18Z",
@@ -68809,6 +69065,17 @@
       "status": "closed",
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5915234719?se=kNmTzgXC8RGUu_Rhx7jCqA&utm_medium=api&utm_source=f62da352&v=54B9F2905B9FBD42F548B1597CCEAAF19CB2ECE4"
+    },
+    "76bdd869cfb5ea53": {
+      "company": "SharkNinja",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Needham, Norfolk County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff",
+      "url": "https://www.adzuna.com/details/5992130852?utm_medium=api&utm_source=f62da352"
     },
     "76bf674f63492fe4": {
       "closed_at": "2026-08-16T06:34:47Z",
@@ -73455,13 +73722,14 @@
       "url": "https://www.adzuna.com/land/ad/5918845411?se=wu7KX5rD8RGYlKz4wh8B5A&utm_medium=api&utm_source=f62da352&v=2A8B107AF9C00992FE54DD37A40F1A5B52AE3D60"
     },
     "7ed55c1109d24aa9": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "CVS Health",
       "first_seen": "2026-12-06T05:46:11Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "Helena, Lewis and Clark County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Director Strategic Operations & Chief of Staff - HR Technology",
       "url": "https://www.adzuna.com/land/ad/5991930960?se=rNrRYTjx8RGsbbnCO4WJmg&utm_medium=api&utm_source=f62da352&v=97DE8CE989CD4F04515A7D3B96987FF2C1541551"
     },
@@ -73500,6 +73768,17 @@
       "status": "closed",
       "title": "Veterinarian - Area Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5823949599?se=uoZ-8aqN8RGv1eY0AXRckA&utm_medium=api&utm_source=f62da352&v=D43CBDDD336A53C229E1C4DA4BB91EF683B480F8"
+    },
+    "7ef9b877188b7d9a": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "State House, Lancaster County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992376558?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=142844BA1C83F8389587798066C3911C93DB999C"
     },
     "7f04c4cc39c3998d": {
       "closed_at": "2026-07-23T19:12:43Z",
@@ -74845,6 +75124,17 @@
       "title": "Veterinarian Area Chief of Staff (Hiring Immediately)",
       "url": "https://www.adzuna.com/land/ad/5968717630?se=XF8noZvi8RG6_8X6c14vlA&utm_medium=api&utm_source=f62da352&v=9FFFFF2EE4AFF0BE73DA2577C6221302F1A1CD42"
     },
+    "81b9d46506936cc7": {
+      "company": "Raydar",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "San Francisco, California",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/5991892063?se=yKIRsofx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=10304B01808FB66CDD89129F13C8800F2E656668"
+    },
     "81b9d8d7de9dced2": {
       "closed_at": "2026-11-14T12:56:49Z",
       "company": "Phoenix Tailings",
@@ -75422,13 +75712,14 @@
       "url": "https://www.adzuna.com/details/5809936670?utm_medium=api&utm_source=f62da352"
     },
     "829c601198bf884c": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "Commonwealth of Pennsylvania",
       "first_seen": "2026-12-05T15:25:04Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "West End, Dauphin County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff, Office of Transformation and Opportunity",
       "url": "https://www.adzuna.com/details/5990603677?utm_medium=api&utm_source=f62da352"
     },
@@ -76379,6 +76670,17 @@
       "status": "closed",
       "title": "Associate, Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5808061304?se=xn1wvquE8RGAlJMQe9ygCA&utm_medium=api&utm_source=f62da352&v=80A150DF4BB905664C2F8CB9141456C1E3F3ED09"
+    },
+    "84426f80b881fb0f": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Washington, D.C., US",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992376111?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=CCC3B641404C9B1D8512A435AFB3A9367E8D231C"
     },
     "844770a386d88143": {
       "closed_at": "2026-11-17T15:28:50Z",
@@ -78635,6 +78937,17 @@
       "status": "closed",
       "title": "Chief of Staff, Office of the President",
       "url": "https://www.adzuna.com/land/ad/5828831424?se=4oEkoT2R8RGExO5K9raumQ&utm_medium=api&utm_source=f62da352&v=802872E3FEB123DD9DCD0EA12F847A47130A1E7E"
+    },
+    "87dac7d251eff940": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Chisolm, Montgomery County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992375461?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=C8148C8B104B1BBE109467470285BDAC0F7C283C"
     },
     "87db1d2150b5ca2b": {
       "closed_at": "2026-10-17T10:07:32Z",
@@ -82057,13 +82370,14 @@
       "url": "https://www.adzuna.com/details/5986216939?utm_medium=api&utm_source=f62da352"
     },
     "8db70ba23218538a": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "Altais Health Solutions",
       "first_seen": "2026-12-04T20:17:12Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "US",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff, Hawaii Market",
       "url": "https://www.adzuna.com/details/5989717768?utm_medium=api&utm_source=f62da352"
     },
@@ -86208,13 +86522,14 @@
       "url": "https://www.adzuna.com/land/ad/5836528671?se=SO6IDk6W8RGBkclIi1idWA&utm_medium=api&utm_source=f62da352&v=3E9260310103699943ED81C5698D7541DCA191C0"
     },
     "94aa113bc80c7ddd": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "Conga",
       "first_seen": "2026-12-05T15:25:04Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "US",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff to the CEO",
       "url": "https://www.adzuna.com/details/5990839652?utm_medium=api&utm_source=f62da352"
     },
@@ -86313,6 +86628,17 @@
       "status": "closed",
       "title": "Director, Chief of Staff - Enterprise Finance Planning",
       "url": "https://www.adzuna.com/land/ad/5918844459?se=HNUy7GrD8RGRp-cPGAs4Ig&utm_medium=api&utm_source=f62da352&v=C5138D6E2AEEDA6DFA5204C67BFC46C92E9918A5"
+    },
+    "94de8bf9bb5f5cc1": {
+      "company": "Hire Point Recruiting",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "New York City, New York",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief Of Staff",
+      "url": "https://www.adzuna.com/land/ad/5991868877?se=yKIRsofx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=5BED6CFF143A4B3576A8207F80BB4FB455CABABB"
     },
     "94e4072d8549ebef": {
       "closed_at": "2026-09-23T21:03:39Z",
@@ -87071,13 +87397,14 @@
       "url": "https://www.adzuna.com/land/ad/5944064629?se=6F-HpYPS8RGql-zd2-dooQ&utm_medium=api&utm_source=f62da352&v=FA14C863E01B86F3A965EA24FCE4EAF7CAF55099"
     },
     "964ab013d380d066": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "CVS Health",
       "first_seen": "2026-12-06T05:46:11Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "Archer, Laramie County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Director Strategic Operations & Chief of Staff - HR Technology",
       "url": "https://www.adzuna.com/land/ad/5991964515?se=rNrRYTjx8RGsbbnCO4WJmg&utm_medium=api&utm_source=f62da352&v=DFDCF43DCF87B05906D5CFD927DE65EFDE09901E"
     },
@@ -87260,6 +87587,17 @@
       "status": "closed",
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/details/5977987365?utm_medium=api&utm_source=f62da352"
+    },
+    "96c98b9cb55c5b8f": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Carson Mall, Carson City",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992378504?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=BCCF7DCB293AFD0231575FAE77A9ADAB88D97350"
     },
     "96ccd10bb78bffa8": {
       "closed_at": "2026-10-13T22:16:37Z",
@@ -88628,6 +88966,17 @@
       "status": "closed",
       "title": "Vice President, Chief of Staff to the CEO",
       "url": "https://www.adzuna.com/land/ad/5822941621?se=wNDTeFGN8RGGgO_n0rmdiQ&utm_medium=api&utm_source=f62da352&v=A5D378F20565E6EA246E6D136CD656D25EAB761D"
+    },
+    "993208d5a342118b": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Edgewood, Richland County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992381621?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=84B6CCD090E7B8B91F5EBD233B890CBF5F9F27C1"
     },
     "9937e2798ab8f806": {
       "closed_at": "2026-10-02T21:48:27Z",
@@ -94920,7 +95269,7 @@
     "a376486084b0043e": {
       "company": "Scale AI",
       "first_seen": "2026-12-02T01:09:47Z",
-      "last_seen": "2026-12-06T05:46:11Z",
+      "last_seen": "2026-12-06T15:13:54Z",
       "location": "San Francisco, CA",
       "slug": "scaleai",
       "source": "greenhouse",
@@ -94987,6 +95336,17 @@
       "status": "closed",
       "title": "Chief of Staff to VP, Data Center Engineering & Infrastructure",
       "url": "https://www.adzuna.com/land/ad/5850442144?se=CsqUvY6d8RGAqoiRcLlpzA&utm_medium=api&utm_source=f62da352&v=67662782CCBDD7E93E788937D900C38E366C2BE2"
+    },
+    "a389174534c9bc4a": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Tallahassee, Leon County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/details/5992393087?utm_medium=api&utm_source=f62da352"
     },
     "a38a13a3248da096": {
       "closed_at": "2026-10-26T22:16:42Z",
@@ -99044,6 +99404,17 @@
       "title": "Veterinarian Area Chief of Staff (Hiring Immediately)",
       "url": "https://www.adzuna.com/land/ad/5968717624?se=cpBeZmHj8RGsY-k7gl4i9g&utm_medium=api&utm_source=f62da352&v=E4FD098A6BBCD7A122FC3F42EB89AF00F05C7490"
     },
+    "aac9c66fdd2fe90f": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Helena, Lewis and Clark County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5991930960?se=yKIRsofx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=97DE8CE989CD4F04515A7D3B96987FF2C1541551"
+    },
     "aad0d73a74bbba74": {
       "closed_at": "2026-08-02T08:20:09Z",
       "company": "Banfield",
@@ -101036,6 +101407,17 @@
       "title": "Chief of Staff, Sales",
       "url": "https://www.adzuna.com/details/5868466644?utm_medium=api&utm_source=f62da352"
     },
+    "ae0da63371ea40e1": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Frankfort, Franklin County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992380200?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=22139876CD633FDCCA6535AC15A255277C5A0FB6"
+    },
     "ae18214af3845e3e": {
       "closed_at": "2026-10-21T03:16:33Z",
       "company": "Datavant",
@@ -101792,6 +102174,17 @@
       "title": "Chief Of Staff",
       "url": "https://www.adzuna.com/details/5918802043?utm_medium=api&utm_source=f62da352"
     },
+    "af7bcd0f83eb7fc4": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Augusta, Kennebec County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5991930583?se=yKIRsofx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=9C9A89C5D3E082FF23E42A1FC6F3482039ECF12C"
+    },
     "af7f69c6442672ce": {
       "closed_at": "2026-11-01T12:39:50Z",
       "company": "CVS Health",
@@ -102332,6 +102725,17 @@
       "title": "Veterinarian - Area Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5823947942?se=3AY28qqN8RG8JMyxbRrc7Q&utm_medium=api&utm_source=f62da352&v=FFD0516A6EE8C4C91F636E49E8A625F06682F940"
     },
+    "b0676df3a9bec1c7": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Montpelier, Washington County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992073804?se=yKIRsofx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=84DC20A5388480E20D10EC097E1233EE1C537068"
+    },
     "b068fc488fe188f6": {
       "closed_at": "2026-10-31T20:57:56Z",
       "company": "Anduril Industries",
@@ -102871,6 +103275,17 @@
       "status": "closed",
       "title": "Executive Assistant/Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5957695944?se=HqssLXLb8RGD5Iv7NVeOtg&utm_medium=api&utm_source=f62da352&v=14CA85F3BA0F76EC85E56799F214C79F0EFA1EB3"
+    },
+    "b166c9e1cc811f83": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Providence, Providence County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5991964695?se=yKIRsofx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=5B85FA7A4076537DD4B5883934EDC3D3BE0F88C7"
     },
     "b16e53c9b8a29eec": {
       "closed_at": "2026-10-25T15:31:46Z",
@@ -103447,6 +103862,17 @@
       "status": "closed",
       "title": "Chief of Staff - Veterinary Medicine",
       "url": "https://www.adzuna.com/land/ad/5870054807?se=aDn8hXeo8RG8xKIibWFxMw&utm_medium=api&utm_source=f62da352&v=0D3EAC561C14C2021C066B33F60FBAA9258E756A"
+    },
+    "b27411bb2886ffff": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Tumwater, Thurston County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992397778?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=7A8CFAD84C6CE88114A956CC8CA9BF4D492090F5"
     },
     "b27a323c1f699234": {
       "closed_at": "2026-08-02T19:05:33Z",
@@ -104227,6 +104653,17 @@
       "status": "closed",
       "title": "Senior Executive Assistant & Chief of Staff to Partner",
       "url": "https://www.adzuna.com/land/ad/5939692805?se=iFI7myHQ8RGleaU3CNHP2g&utm_medium=api&utm_source=f62da352&v=3D64F4F18F78B322E37128C4C4A93F3F123208F4"
+    },
+    "b39f6acfe71bd706": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Five Points, Wake County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992392044?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=D78F9960599D93E69C1CE15576C78269124F49C9"
     },
     "b3a14c927f583adb": {
       "closed_at": "2026-09-22T16:15:17Z",
@@ -107516,6 +107953,17 @@
       "title": "Director, Chief of Staff - Enterprise Finance Planning",
       "url": "https://www.adzuna.com/land/ad/5918850231?se=wu7KX5rD8RGYlKz4wh8B5A&utm_medium=api&utm_source=f62da352&v=B72BE790C82E81412621A07AC7EA59FE95C6AB14"
     },
+    "b8f0b6bbeb301f79": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Lansing, Ingham County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992384384?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=486DA081252D7815B0C7AA1DCC4B078508B1A886"
+    },
     "b8f5dc252a6d69ee": {
       "closed_at": "2026-08-11T18:58:05Z",
       "company": "Banfield",
@@ -107600,6 +108048,17 @@
       "title": "Special Projects Coordinator- Chief of Staff & Government Relations",
       "url": "https://www.adzuna.com/land/ad/5850460258?se=3pFWPCud8RGhArhxtbtVlg&utm_medium=api&utm_source=f62da352&v=35B1136630C0EB71D16A4EA6F84FB528D96797E3"
     },
+    "b916cc4aa0ef4865": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Atlanta, Fulton County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992392971?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=27A35DB1114E16D650D053487823B7E7CB633877"
+    },
     "b91705ac4464b7be": {
       "closed_at": "2026-08-28T09:27:54Z",
       "company": "United States Digital Space LLC",
@@ -107611,6 +108070,17 @@
       "status": "closed",
       "title": "Chief of Staff \u2013 Legal Ops & Strategy (San Francisco)",
       "url": "https://www.adzuna.com/details/5857143459?utm_medium=api&utm_source=f62da352"
+    },
+    "b917cf96955d3fbf": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Annapolis, Anne Arundel County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992376555?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=FBEFDA21F42145F3F037085608CB78CD93918038"
     },
     "b92073f03daa00f4": {
       "closed_at": "2026-10-15T03:09:10Z",
@@ -109280,6 +109750,17 @@
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/details/5979425171?utm_medium=api&utm_source=f62da352"
     },
+    "bbf29fe2654f0b6e": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Saint Paul, Ramsey County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992385422?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=F882EADF0A6AA5001D1A7C1126138D29B4A40B53"
+    },
     "bbf6ec1b84255026": {
       "closed_at": "2026-09-23T16:04:47Z",
       "company": "Western Digital",
@@ -109351,6 +109832,17 @@
       "status": "closed",
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5878785144?se=Qlgol4yt8RGZ166tHMwFqg&utm_medium=api&utm_source=f62da352&v=D67DB6A46045A5A42B03B0F7074E99613A1E8F95"
+    },
+    "bc08d58d3df85590": {
+      "company": "Medical College of Wisconsin",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Milwaukee, Milwaukee County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Senior Vice President, External Affairs and Chief of Staff",
+      "url": "https://www.adzuna.com/details/5992251048?utm_medium=api&utm_source=f62da352"
     },
     "bc09abb7564934b6": {
       "closed_at": "2026-07-24T02:28:17Z",
@@ -110001,13 +110493,14 @@
       "url": "https://www.adzuna.com/land/ad/5847220510?se=rvYFoZib8RG33K-LVeyx-w&utm_medium=api&utm_source=f62da352&v=C95D6F467263EF9AFC83AB80E092DF4BE6FAC972"
     },
     "bcf5764e1d8c08bd": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "Revantage",
       "first_seen": "2026-12-05T15:25:04Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "Dallas, Texas",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Deputy Chief of Staff",
       "url": "https://www.adzuna.com/details/5990685458?utm_medium=api&utm_source=f62da352"
     },
@@ -111151,6 +111644,17 @@
       "title": "Chief of Staff, Founder's Office",
       "url": "https://www.adzuna.com/land/ad/5926223221?se=lAYXzFPH8RGbgYCAhP1dOA&utm_medium=api&utm_source=f62da352&v=8FC73A84FE1CEE8223EF65A8FF0800695F17832D"
     },
+    "bed4e430a2081a30": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "La Cienga, Santa Fe County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992374436?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=3D74DA19914FD2715F2C351067FB8F447F4E3C78"
+    },
     "bee4b0c0d4e38dad": {
       "closed_at": "2026-10-02T11:51:43Z",
       "company": "Mission Pet Health",
@@ -111967,6 +112471,17 @@
       "title": "Chief of Staff, GTM",
       "url": "https://www.adzuna.com/land/ad/5887600316?se=RKB5P9qy8RGv64qE4zjWDA&utm_medium=api&utm_source=f62da352&v=BED34FB941FA0D612ACE8CDE324CD3EC11D0B7D8"
     },
+    "c045b0dba70bd67c": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Archer, Laramie County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5991964515?se=yKIRsofx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=DFDCF43DCF87B05906D5CFD927DE65EFDE09901E"
+    },
     "c04b4a123c6b4d5c": {
       "closed_at": "2026-10-07T12:37:51Z",
       "company": "Foster Success",
@@ -112772,13 +113287,14 @@
       "url": "https://www.adzuna.com/land/ad/5933247409?se=tptiOi_L8RGq65mh8wCbFA&utm_medium=api&utm_source=f62da352&v=600DB76D2FED8DFFFEE37AE2A1AA6F6A57D4AA96"
     },
     "c187d2cfe472f97e": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "Xsolla",
       "first_seen": "2026-12-06T05:46:11Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "Los Angeles, Los Angeles County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5991872375?se=rNrRYTjx8RGsbbnCO4WJmg&utm_medium=api&utm_source=f62da352&v=5B0DD91F7ABFD638754BB93CADEBCD691B0A48A1"
     },
@@ -113826,6 +114342,17 @@
       "title": "Household Chief of Staff & Operations Lead",
       "url": "https://www.adzuna.com/land/ad/5865145527?se=UN8s9Xim8RGehPSUdmwhIg&utm_medium=api&utm_source=f62da352&v=FC8A6AADA67C71FA0112BAAE1612F37DD43CD440"
     },
+    "c34acb640317412c": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Jackson, Hinds County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992378281?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=AA2FBE96CF578535CBAF420ECAF8FC6378BA3E63"
+    },
     "c34c0f0565e31d15": {
       "closed_at": "2026-08-02T08:20:09Z",
       "company": "Banfield",
@@ -114473,6 +115000,17 @@
       "status": "closed",
       "title": "Area Chief of Staff Veterinarian",
       "url": "https://www.adzuna.com/land/ad/5961058837?se=ullyZdTd8RGAkYfgqEGHtA&utm_medium=api&utm_source=f62da352&v=96672A349DC3107193E1DEA83FE2B81AB1B4C074"
+    },
+    "c4787ee7044cac9a": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Wyoming, Kent County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5991964639?se=yKIRsofx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=B276D6E8D3F2B6DA71BC70CE48EA4D95954E0C30"
     },
     "c479a45d62317b54": {
       "closed_at": "2026-12-02T01:09:47Z",
@@ -116850,6 +117388,17 @@
       "title": "Chief of Staff - Veterinarian",
       "url": "https://www.adzuna.com/land/ad/5874212182?se=gCfqfjus8RGX79OIAGii3A&utm_medium=api&utm_source=f62da352&v=C2825FC8959FD13D951FFB23B8BDAF27AA4E8D6A"
     },
+    "c8a0186047220424": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Cedar, Cole County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992387929?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=448C99E8A082CB1EE58DAE5AE8B0CD392E3FE201"
+    },
     "c8a341ecf22fe284": {
       "closed_at": "2026-09-16T10:49:41Z",
       "company": "University of Washington Medical Center",
@@ -117825,7 +118374,7 @@
     "ca845510aede502e": {
       "company": "Oldcastle Payroll, Inc",
       "first_seen": "2026-12-06T05:46:11Z",
-      "last_seen": "2026-12-06T05:46:11Z",
+      "last_seen": "2026-12-06T15:13:54Z",
       "location": "Lenox Square Finance, Fulton County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -118768,6 +119317,17 @@
       "status": "closed",
       "title": "Veterinary Area Chief of Staff \u2014 Lead Quality Care",
       "url": "https://www.adzuna.com/land/ad/5865149351?se=jNnEKUSm8RGUNa3mkcr13g&utm_medium=api&utm_source=f62da352&v=7D3E0F63D0A1879894E772496DE1E41EF758A2DF"
+    },
+    "cc25fe21b028a5ad": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Trenton, Mercer County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992389244?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=633C72D42895F36868FD7332B83E145BB61AB11A"
     },
     "cc34b2684bd22036": {
       "closed_at": "2026-09-30T21:51:23Z",
@@ -122381,6 +122941,17 @@
       "title": "Chief of Staff, Sales (Nexis Solutions)",
       "url": "https://www.adzuna.com/land/ad/5900652634?se=fDbLso-68RGCw6kuTDrJlg&utm_medium=api&utm_source=f62da352&v=3615704F836075F0FBF2A8E414E9231AB11047D6"
     },
+    "d250b9f2f67fc24c": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Talcott Village, Hartford County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992371906?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=AEAB9E791770442C968C7D5E781477659FEAE9F0"
+    },
     "d251f3d96df301b3": {
       "closed_at": "2026-08-01T02:33:50Z",
       "company": "AbbVie",
@@ -125298,13 +125869,14 @@
       "url": "https://www.adzuna.com/land/ad/5900509530?se=LgdDkzu78RGV2Kx8uUfkiA&utm_medium=api&utm_source=f62da352&v=D6093178B6C96A75F42830C1A470A30DD0ADEE53"
     },
     "d73fef10730f8a9a": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "CVS Health",
       "first_seen": "2026-12-06T05:46:11Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "Wyoming, Kent County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Director Strategic Operations & Chief of Staff - HR Technology",
       "url": "https://www.adzuna.com/land/ad/5991964639?se=rNrRYTjx8RGsbbnCO4WJmg&utm_medium=api&utm_source=f62da352&v=B276D6E8D3F2B6DA71BC70CE48EA4D95954E0C30"
     },
@@ -126389,13 +126961,14 @@
       "url": "https://www.adzuna.com/land/ad/5884693095?se=3BTKNn2x8RGKueTDCc9nGA&utm_medium=api&utm_source=f62da352&v=9EFB970899645F71364D779C8BD2EAA984405F88"
     },
     "d925f9ed67c20ad8": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "AI Digest",
       "first_seen": "2026-12-05T15:25:04Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "US",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/details/5990891179?utm_medium=api&utm_source=f62da352"
     },
@@ -126702,7 +127275,7 @@
     "d9b97d238e77ba61": {
       "company": "JPMorgan Chase Bank, N.A.",
       "first_seen": "2026-12-06T05:46:11Z",
-      "last_seen": "2026-12-06T05:46:11Z",
+      "last_seen": "2026-12-06T15:13:54Z",
       "location": "Summit Avenue, Hudson County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -129365,7 +129938,7 @@
     "de07a7da6674c205": {
       "company": "Replit",
       "first_seen": "2026-10-27T21:48:25Z",
-      "last_seen": "2026-12-06T05:46:11Z",
+      "last_seen": "2026-12-06T15:13:54Z",
       "location": "Foster City, CA",
       "slug": "replit",
       "source": "ashby",
@@ -129578,13 +130151,14 @@
       "url": "https://www.adzuna.com/land/ad/5874450358?se=RG3FHp6r8RGIJqh87QWbzg&utm_medium=api&utm_source=f62da352&v=1EAAE263EAD246295B46C8AC8AFBC13F4F7CCE06"
     },
     "de50e1166932cff9": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "CVS Health",
       "first_seen": "2026-12-06T05:46:11Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "Bismarck, Burleigh County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Director Strategic Operations & Chief of Staff - HR Technology",
       "url": "https://www.adzuna.com/land/ad/5991964576?se=rNrRYTjx8RGsbbnCO4WJmg&utm_medium=api&utm_source=f62da352&v=E65C6C8726672361B0F907A73FCAC01CD6454762"
     },
@@ -130669,13 +131243,14 @@
       "url": "https://www.adzuna.com/land/ad/5873215986?se=AHK69maq8RGogquEo3zAlQ&utm_medium=api&utm_source=f62da352&v=AA897925484D9C6DF6041AC9C27A3F3AF4D6D0AC"
     },
     "e03a2f5270bd1897": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "Capital One",
       "first_seen": "2026-12-05T15:25:04Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "Capitol, Richmond",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Sr. Administrative Assistant - Retail Bank, Chief of Staff",
       "url": "https://www.adzuna.com/details/5991067491?utm_medium=api&utm_source=f62da352"
     },
@@ -137987,6 +138562,17 @@
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5882506849?se=Eg2oLOuv8RGhe8--YZ_w9w&utm_medium=api&utm_source=f62da352&v=B77E5EF6887B285185E1A80FFA19A6950357BA62"
     },
+    "ec84749c34c5306b": {
+      "company": "Way",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Austin, Travis County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/5991865849?se=yKIRsofx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=CA29D5F1C53B6EF1DC3839B0E045F050AE5E91A3"
+    },
     "ec8b888b799bd6a8": {
       "closed_at": "2026-10-20T10:55:00Z",
       "company": "Datavant",
@@ -138168,13 +138754,14 @@
       "url": "https://www.adzuna.com/details/5837391568?utm_medium=api&utm_source=f62da352"
     },
     "ecc2658927f2a13b": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "Pacific Gas And Electric Company",
       "first_seen": "2026-12-05T05:58:01Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "Oakland, Alameda County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff, Principal",
       "url": "https://www.adzuna.com/details/5990276095?utm_medium=api&utm_source=f62da352"
     },
@@ -138741,6 +139328,17 @@
       "status": "closed",
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/details/5874025544?utm_medium=api&utm_source=f62da352"
+    },
+    "edebb92e013b7e8d": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Pierre, Hughes County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5991964743?se=yKIRsofx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=1A7AB75BC05BEEE0BA643E8FF5F54A1582529218"
     },
     "eded7d31cdfa29a4": {
       "closed_at": "2026-11-11T13:32:05Z",
@@ -139557,6 +140155,17 @@
       "status": "closed",
       "title": "Chief of Staff, IT Business Systems & Digital Employee Experience",
       "url": "https://www.adzuna.com/land/ad/5892735850?se=JDD0ATS28RGrwJOOm3vXfg&utm_medium=api&utm_source=f62da352&v=7F62DD1412EFC8451A00373B66F89A84846232B8"
+    },
+    "ef053e63f4829813": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Phoenix, Maricopa County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992385481?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=0DC1FBF1AC55C2CB502C57F1BFE3485A80EE66C2"
     },
     "ef069fc5b552d9cf": {
       "closed_at": "2026-10-16T20:29:20Z",
@@ -143422,6 +144031,17 @@
       "title": "Chief of Staff for Capacity Planning and Management",
       "url": "https://www.adzuna.com/land/ad/5868277563?se=XlPgwoOn8RGYPeNUtjqvZg&utm_medium=api&utm_source=f62da352&v=357E9F01F16D4176180DCC644B71CA69520C99CC"
     },
+    "f5be17544de248a5": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Penbrook, Dauphin County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/details/5992366318?utm_medium=api&utm_source=f62da352"
+    },
     "f5bf107bdc6978cb": {
       "closed_at": "2026-09-20T03:21:30Z",
       "company": "CenterWell",
@@ -144850,6 +145470,17 @@
       "title": "Chief of Staff, Go to Market",
       "url": "https://www.adzuna.com/details/5806769282?utm_medium=api&utm_source=f62da352"
     },
+    "f862bb29234a41e2": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Concord, Merrimack County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5991313901?se=sIfksofx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=f62da352&v=DAD42E593C40DA6DA03E3EED9B9EFED88B00B0D3"
+    },
     "f863d2ce7780b633": {
       "closed_at": "2026-08-05T02:12:55Z",
       "company": "Akamai Technologies, Inc.",
@@ -145738,6 +146369,17 @@
       "title": "Executive Assistant to the Chief of Staff",
       "url": "https://www.adzuna.com/details/5981130069?utm_medium=api&utm_source=f62da352"
     },
+    "f99f3754b12188ce": {
+      "company": "Inland Imaging",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "US",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff to the CEO",
+      "url": "https://www.adzuna.com/details/5991981690?utm_medium=api&utm_source=f62da352"
+    },
     "f99fbd29a5c96901": {
       "closed_at": "2026-10-03T03:45:55Z",
       "company": "Mission Pet Health",
@@ -146291,13 +146933,14 @@
       "url": "https://www.adzuna.com/land/ad/5847233025?se=bIUXA2qb8RGxz5jSBNBO0Q&utm_medium=api&utm_source=f62da352&v=47D38DB7502FF42FD230E27DAFE3266BA57540FE"
     },
     "fa800e034c2b6aaa": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "CVS Health",
       "first_seen": "2026-12-06T05:46:11Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "Providence, Providence County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Director Strategic Operations & Chief of Staff - HR Technology",
       "url": "https://www.adzuna.com/land/ad/5991964695?se=rNrRYTjx8RGsbbnCO4WJmg&utm_medium=api&utm_source=f62da352&v=5B85FA7A4076537DD4B5883934EDC3D3BE0F88C7"
     },
@@ -146744,6 +147387,17 @@
       "status": "closed",
       "title": "Chief of Staff / Senior Business Consultant (Palm Beach County)",
       "url": "https://www.adzuna.com/land/ad/5939582138?se=7uIRwWDQ8RGrV9qPojDs1w&utm_medium=api&utm_source=f62da352&v=293B704D1A764DD2A410FC290D8AF449949FA008"
+    },
+    "fb42a10cd4325925": {
+      "company": "Pflugerville ISD",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "US",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Administrative Associate, Sr. - Chief of Staff",
+      "url": "https://www.adzuna.com/details/5992306448?utm_medium=api&utm_source=f62da352"
     },
     "fb46c966726833f4": {
       "closed_at": "2026-09-11T15:50:52Z",
@@ -147682,13 +148336,14 @@
       "url": "https://www.adzuna.com/land/ad/5891843187?se=ENxFBDS28RGVK77OOimlQQ&utm_medium=api&utm_source=f62da352&v=DADBEB11815352F921F220C9924B8D3C6163D14A"
     },
     "fcc72be2ab921d5d": {
+      "closed_at": "2026-12-06T15:13:54Z",
       "company": "Marlowe Keynes LLC",
       "first_seen": "2026-12-06T05:46:11Z",
       "last_seen": "2026-12-06T05:46:11Z",
       "location": "New York City, New York",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5990356316?se=WvKlYzjx8RGLdsFRvFL8yg&utm_medium=api&utm_source=f62da352&v=4BAF223A039FA77D47EAD5E38C230FBACC60CB1A"
     },
@@ -148940,6 +149595,17 @@
       "title": "Advanced Optics Technology Portfolio Manager and Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5905056200?se=Nu5sRea98RGs4p7qNUO4VA&utm_medium=api&utm_source=f62da352&v=3298B72CD4B527FC186B77925C93119816DAEE18"
     },
+    "ff05a8547df9307a": {
+      "company": "CVS Health",
+      "first_seen": "2026-12-06T15:13:54Z",
+      "last_seen": "2026-12-06T15:13:54Z",
+      "location": "Uptown, Marion County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director Strategic Operations & Chief of Staff - HR Technology",
+      "url": "https://www.adzuna.com/land/ad/5992387609?se=rl06sYfx8RGImpgnGlinsw&utm_medium=api&utm_source=f62da352&v=911F6AC53B1F4BAFD46E2E7CB763DE9BAB1D167B"
+    },
     "ff05ab6ff34cf6fe": {
       "closed_at": "2026-09-22T10:56:52Z",
       "company": "Western Digital",
@@ -149565,5 +150231,5 @@
       "url": "https://www.adzuna.com/details/5816410970?utm_medium=api&utm_source=f62da352"
     }
   },
-  "last_run": "2026-12-06T05:46:11Z"
+  "last_run": "2026-12-06T15:13:54Z"
 }
