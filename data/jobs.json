@@ -3839,7 +3839,7 @@
     "0624098c23ddae88": {
       "company": "Arlington Public Schools",
       "first_seen": "2026-12-19T11:28:30Z",
-      "last_seen": "2026-12-19T16:30:14Z",
+      "last_seen": "2026-12-19T20:51:51Z",
       "location": "Arlington, Arlington County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -7678,7 +7678,7 @@
     "0be9011e65fdb451": {
       "company": "Banfield Pet Hospital",
       "first_seen": "2026-12-19T16:30:14Z",
-      "last_seen": "2026-12-19T16:30:14Z",
+      "last_seen": "2026-12-19T20:51:51Z",
       "location": "US",
       "slug": "adzuna",
       "source": "adzuna",
@@ -9225,7 +9225,7 @@
     "0e0270e787365c03": {
       "company": "Core Scientific",
       "first_seen": "2026-12-19T11:28:30Z",
-      "last_seen": "2026-12-19T16:30:14Z",
+      "last_seen": "2026-12-19T20:51:51Z",
       "location": "US",
       "slug": "adzuna",
       "source": "adzuna",
@@ -10913,6 +10913,17 @@
       "title": "Veterinarian - Area Chief of Staff",
       "url": "https://www.adzuna.com/details/5832928981?utm_medium=api&utm_source=f62da352"
     },
+    "11065cf18dc162a7": {
+      "company": "Peak Support LLC",
+      "first_seen": "2026-12-19T20:51:51Z",
+      "last_seen": "2026-12-19T20:51:51Z",
+      "location": "Cambridge, Middlesex County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff | Colombia",
+      "url": "https://www.adzuna.com/land/ad/6010557682?se=2lGRD-778RGfLuwQO5t2CQ&utm_medium=api&utm_source=f62da352&v=A486364DCCEC284E3569214594C2FEAFD6184DED"
+    },
     "110943c99956806f": {
       "closed_at": "2026-12-16T23:44:47Z",
       "company": "Oracle",
@@ -11418,13 +11429,14 @@
       "url": "https://www.adzuna.com/land/ad/5884750358?se=YsfWO0ex8RGErbR4kG1BOA&utm_medium=api&utm_source=f62da352&v=236109976A665FB649C6E50771EFE5E1047F2F3C"
     },
     "11f4d1b22167497e": {
+      "closed_at": "2026-12-19T20:51:51Z",
       "company": "Convergent Research",
       "first_seen": "2026-12-19T16:30:14Z",
       "last_seen": "2026-12-19T16:30:14Z",
       "location": "Berkeley, Alameda County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Oath Technologies - Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/6011377080?se=Xh4rhsn78RGfLuwQO5t2CQ&utm_medium=api&utm_source=f62da352&v=E9799538F1B82FAFBFCF96F2F7692B6CE56D2720"
     },
@@ -12855,6 +12867,17 @@
       "status": "closed",
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5961078168?se=WrKuEYrd8RGO08P2w8KR3g&utm_medium=api&utm_source=f62da352&v=5F6C34241AD25CC0FDDA66FCBAE822605D377917"
+    },
+    "14779b4c133bd58e": {
+      "company": "Peak Support LLC",
+      "first_seen": "2026-12-19T20:51:51Z",
+      "last_seen": "2026-12-19T20:51:51Z",
+      "location": "Cambridge, Middlesex County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff | Honduras",
+      "url": "https://www.adzuna.com/land/ad/6011357969?se=-p9cDe778RGyXvd8pZbabg&utm_medium=api&utm_source=f62da352&v=24E7AA1921351C74CA7D1B3A329EB306A66D9FBA"
     },
     "1479a70d763b9c5a": {
       "closed_at": "2026-11-18T15:04:25Z",
@@ -17983,7 +18006,7 @@
     "1d29f6a2183426ac": {
       "company": "Capital One",
       "first_seen": "2026-12-19T16:30:14Z",
-      "last_seen": "2026-12-19T16:30:14Z",
+      "last_seen": "2026-12-19T20:51:51Z",
       "location": "Tysons Corner, Fairfax County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -22026,7 +22049,7 @@
     "2423935cdd83ef3b": {
       "company": "TAIT Towers",
       "first_seen": "2026-12-19T16:30:14Z",
-      "last_seen": "2026-12-19T16:30:14Z",
+      "last_seen": "2026-12-19T20:51:51Z",
       "location": "Edgewood, Orange County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -27062,6 +27085,17 @@
       "title": "Chief of Staff, COO and VP of Ambulatory Operations",
       "url": "https://www.adzuna.com/land/ad/5989629580?se=-rqClgbx8RGxX6ih33Psxg&utm_medium=api&utm_source=f62da352&v=13A47DAD6D5B6E6C9BA3FC16B9335CF266886DE1"
     },
+    "2c19c5470166db90": {
+      "company": "Capital One",
+      "first_seen": "2026-12-19T20:51:51Z",
+      "last_seen": "2026-12-19T20:51:51Z",
+      "location": "Harvard Square, Middlesex County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director, Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/6011218550?se=-p9cDe778RGyXvd8pZbabg&utm_medium=api&utm_source=f62da352&v=2C12C2055172855DB70C18CCDF0F8DDEFF77A12B"
+    },
     "2c1b62daa46efa2a": {
       "closed_at": "2026-11-19T05:52:35Z",
       "company": "Coinbase",
@@ -30159,13 +30193,14 @@
       "url": "https://www.adzuna.com/land/ad/5999904430?se=QPnjiXP28RGSCe0hnxOY1A&utm_medium=api&utm_source=f62da352&v=3E732E50CFB9843A5CC21C2726B0E4AF7D525CCF"
     },
     "30b4b708a7632d74": {
+      "closed_at": "2026-12-19T20:51:51Z",
       "company": "Moses/Weitzman Health System",
       "first_seen": "2026-12-19T16:30:14Z",
       "last_seen": "2026-12-19T16:30:14Z",
       "location": "Middletown, Middlesex County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Assistant Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/6011223205?se=Xh4rhsn78RGfLuwQO5t2CQ&utm_medium=api&utm_source=f62da352&v=EF90A41D5D0E513ECD7FF09BCE9D9372141D4C27"
     },
@@ -34441,6 +34476,17 @@
       "title": "Chief of Staff Veterinarian",
       "url": "https://www.adzuna.com/details/6007092862?utm_medium=api&utm_source=f62da352"
     },
+    "3780d786a44e5dbf": {
+      "company": "HP Inc.",
+      "first_seen": "2026-12-19T20:51:51Z",
+      "last_seen": "2026-12-19T20:51:51Z",
+      "location": "Salmon Creek, Clark County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff to Print Finance Leader",
+      "url": "https://www.adzuna.com/land/ad/6009748341?se=2lGRD-778RGfLuwQO5t2CQ&utm_medium=api&utm_source=f62da352&v=EDC5A4EA5174048D04BEFA9D5255ECA222A7B9D2"
+    },
     "37843270fae1d18e": {
       "closed_at": "2026-11-01T04:20:12Z",
       "company": "CVS Health",
@@ -35449,6 +35495,17 @@
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5890509776?se=msoVuT208RG21Njjpj2Wpg&utm_medium=api&utm_source=f62da352&v=0EB6F870456D267A43D1FB598F049FCE76161220"
     },
+    "38d466e4e2a320af": {
+      "company": "Northrop Grumman",
+      "first_seen": "2026-12-19T20:51:51Z",
+      "last_seen": "2026-12-19T20:51:51Z",
+      "location": "Huntsville, Madison County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff (Project Mgr. III) of Production/Operations",
+      "url": "https://www.adzuna.com/land/ad/6009655906?se=2lGRD-778RGfLuwQO5t2CQ&utm_medium=api&utm_source=f62da352&v=4307259F21EDE8E8A5B7701577FDDFF828C0F2C0"
+    },
     "38d9e1c8ba50d4ec": {
       "closed_at": "2026-09-25T11:06:56Z",
       "company": "VTS",
@@ -35608,7 +35665,7 @@
     "390c76bad3d8389d": {
       "company": "Dropbox",
       "first_seen": "2026-12-19T11:28:30Z",
-      "last_seen": "2026-12-19T16:30:14Z",
+      "last_seen": "2026-12-19T20:51:51Z",
       "location": "US",
       "slug": "adzuna",
       "source": "adzuna",
@@ -37249,13 +37306,14 @@
       "url": "https://www.adzuna.com/land/ad/5823279909?se=7pNXR4GN8RG8DqYT68M2aw&utm_medium=api&utm_source=f62da352&v=35A8885C47071299A2D2922C141096E37DAFD6C6"
     },
     "3baa66bebda6e1fc": {
+      "closed_at": "2026-12-19T20:51:51Z",
       "company": "Capital One",
       "first_seen": "2026-12-19T16:30:14Z",
       "last_seen": "2026-12-19T16:30:14Z",
       "location": "Harvard Square, Middlesex County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Director, Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/6011218550?se=Xh4rhsn78RGfLuwQO5t2CQ&utm_medium=api&utm_source=f62da352&v=2C12C2055172855DB70C18CCDF0F8DDEFF77A12B"
     },
@@ -39578,7 +39636,7 @@
     "3f078ef550bdd2d4": {
       "company": "Hope Leadership Academy",
       "first_seen": "2026-12-19T11:28:30Z",
-      "last_seen": "2026-12-19T16:30:14Z",
+      "last_seen": "2026-12-19T20:51:51Z",
       "location": "Mission Hills, Johnson County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -48094,6 +48152,17 @@
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5803641583?se=jACw-YaB8RGCrfcnA6zV9Q&utm_medium=api&utm_source=f62da352&v=2C58BECEF0EB89CC0A35708EC328E343BE73D876"
     },
+    "4c9699241b4c9364": {
+      "company": "Capital One",
+      "first_seen": "2026-12-19T20:51:51Z",
+      "last_seen": "2026-12-19T20:51:51Z",
+      "location": "Grand Central, Manhattan",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director, Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/6011245775?se=-p9cDe778RGyXvd8pZbabg&utm_medium=api&utm_source=f62da352&v=3F27A18F45A3B695A4960B89CC79B0D632CEE59B"
+    },
     "4c9e762e713d94c4": {
       "closed_at": "2026-07-30T19:21:37Z",
       "company": "Niural",
@@ -52045,7 +52114,7 @@
     "52d39b0838853152": {
       "company": "Nutramax Laboratories",
       "first_seen": "2026-12-19T11:28:30Z",
-      "last_seen": "2026-12-19T16:30:14Z",
+      "last_seen": "2026-12-19T20:51:51Z",
       "location": "Lancaster, Lancaster County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -53468,6 +53537,17 @@
       "status": "closed",
       "title": "Veterinarian - Area Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5856769822?se=KsuPjIah8RGhZ7gcUJZivg&utm_medium=api&utm_source=f62da352&v=24E467CB24AEA342AEEB4D03876DDC42BF7E7DB3"
+    },
+    "5568eba89acf38ab": {
+      "company": "CoreWeave",
+      "first_seen": "2026-12-19T20:51:51Z",
+      "last_seen": "2026-12-19T20:51:51Z",
+      "location": "Sunnyvale, Santa Clara County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff, IaaS and Compute Architecture",
+      "url": "https://www.adzuna.com/land/ad/6009894369?se=2lGRD-778RGfLuwQO5t2CQ&utm_medium=api&utm_source=f62da352&v=68DDF6A65D202C3BA6BB204A0F88DC1EAFCB34A1"
     },
     "556d3890aa7d0e37": {
       "closed_at": "2026-12-09T19:56:30Z",
@@ -58282,13 +58362,14 @@
       "url": "https://www.adzuna.com/land/ad/5850439367?se=3pFWPCud8RGhArhxtbtVlg&utm_medium=api&utm_source=f62da352&v=51FDA5D240843A6441A0F4AFB65ED0D983890B2F"
     },
     "5d8d5459f7dbbf3c": {
+      "closed_at": "2026-12-19T20:51:51Z",
       "company": "Capital One",
       "first_seen": "2026-12-19T16:30:14Z",
       "last_seen": "2026-12-19T16:30:14Z",
       "location": "Grand Central, Manhattan",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Director, Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/6011245775?se=Xh4rhsn78RGfLuwQO5t2CQ&utm_medium=api&utm_source=f62da352&v=3F27A18F45A3B695A4960B89CC79B0D632CEE59B"
     },
@@ -62744,6 +62825,17 @@
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5890507517?se=yCReaqK08RGMKJQ-dpRMIg&utm_medium=api&utm_source=f62da352&v=B4CCA3DC0C501BDA1F04F59DCAAA4FDFCEF5DD0F"
     },
+    "641a4ee809b8f47d": {
+      "company": "Capital One",
+      "first_seen": "2026-12-19T20:51:51Z",
+      "last_seen": "2026-12-19T20:51:51Z",
+      "location": "Mc Lean, Fairfax County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Director, Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/6009436216?se=2lGRD-778RGfLuwQO5t2CQ&utm_medium=api&utm_source=f62da352&v=4C92E8F9408B131542C3D0393138A69F1EAEB4C9"
+    },
     "6422d320c0ce12a7": {
       "closed_at": "2026-11-20T14:52:34Z",
       "company": "Coinbase",
@@ -63095,7 +63187,7 @@
     "64ccfde16eb9fee0": {
       "company": "Moses/Weitzman Health System",
       "first_seen": "2026-12-19T16:30:14Z",
-      "last_seen": "2026-12-19T16:30:14Z",
+      "last_seen": "2026-12-19T20:51:51Z",
       "location": "US",
       "slug": "adzuna",
       "source": "adzuna",
@@ -63560,13 +63652,14 @@
       "url": "https://www.adzuna.com/land/ad/5992516733?se=WGZ1ZtDx8RGIcuhQ5mYYug&utm_medium=api&utm_source=f62da352&v=E171D7885C3E8E7553EDF82C1ABBC5DF44ACF59A"
     },
     "65a440f038d03b3e": {
+      "closed_at": "2026-12-19T20:51:51Z",
       "company": "CoreWeave",
       "first_seen": "2026-12-19T16:30:14Z",
       "last_seen": "2026-12-19T16:30:14Z",
       "location": "Sunnyvale, Santa Clara County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff, IaaS and Compute Architecture",
       "url": "https://www.adzuna.com/land/ad/6009894369?se=HEd-iMn78RG-BPkgZMdvLA&utm_medium=api&utm_source=f62da352&v=68DDF6A65D202C3BA6BB204A0F88DC1EAFCB34A1"
     },
@@ -64651,13 +64744,14 @@
       "url": "https://www.adzuna.com/details/5870788934?utm_medium=api&utm_source=f62da352"
     },
     "67c7a4ec1732a83b": {
+      "closed_at": "2026-12-19T20:51:51Z",
       "company": "HP Inc.",
       "first_seen": "2026-12-19T16:30:14Z",
       "last_seen": "2026-12-19T16:30:14Z",
       "location": "Salmon Creek, Clark County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff to Print Finance Leader",
       "url": "https://www.adzuna.com/land/ad/6009748341?se=HEd-iMn78RG-BPkgZMdvLA&utm_medium=api&utm_source=f62da352&v=EDC5A4EA5174048D04BEFA9D5255ECA222A7B9D2"
     },
@@ -65252,7 +65346,7 @@
     "68d53e1d2032d119": {
       "company": "Robert Half",
       "first_seen": "2026-12-18T17:32:33Z",
-      "last_seen": "2026-12-19T16:30:14Z",
+      "last_seen": "2026-12-19T20:51:51Z",
       "location": "Scott, Lackawanna County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -69067,7 +69161,7 @@
     "6f1c5be2b16ac50b": {
       "company": "Releady",
       "first_seen": "2026-12-19T16:30:14Z",
-      "last_seen": "2026-12-19T16:30:14Z",
+      "last_seen": "2026-12-19T20:51:51Z",
       "location": "San Francisco, California",
       "slug": "adzuna",
       "source": "adzuna",
@@ -73530,7 +73624,7 @@
     "7636ef0db3470735": {
       "company": "Cross Border Talents",
       "first_seen": "2026-12-18T17:32:33Z",
-      "last_seen": "2026-12-19T16:30:14Z",
+      "last_seen": "2026-12-19T20:51:51Z",
       "location": "San Francisco, California",
       "slug": "adzuna",
       "source": "adzuna",
@@ -73539,13 +73633,14 @@
       "url": "https://www.adzuna.com/details/6009747636?utm_medium=api&utm_source=f62da352"
     },
     "7638a7a4add19d98": {
+      "closed_at": "2026-12-19T20:51:51Z",
       "company": "Northrop Grumman",
       "first_seen": "2026-12-19T16:30:14Z",
       "last_seen": "2026-12-19T16:30:14Z",
       "location": "Roy, Weber County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff (Project Mgr. III) of Production/Operations",
       "url": "https://www.adzuna.com/land/ad/6011219451?se=Xh4rhsn78RGfLuwQO5t2CQ&utm_medium=api&utm_source=f62da352&v=C34D1EE28C77AE23DAE5EE158934FE7346067517"
     },
@@ -77044,7 +77139,7 @@
     "7bc2143bdca7bc51": {
       "company": "Fresenius Medical Care",
       "first_seen": "2026-12-19T11:28:30Z",
-      "last_seen": "2026-12-19T16:30:14Z",
+      "last_seen": "2026-12-19T20:51:51Z",
       "location": "Waltham, Middlesex County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -83929,13 +84024,14 @@
       "url": "https://www.adzuna.com/details/5928580191?utm_medium=api&utm_source=f62da352"
     },
     "87051124a4213e15": {
+      "closed_at": "2026-12-19T20:51:51Z",
       "company": "Northrop Grumman",
       "first_seen": "2026-12-19T16:30:14Z",
       "last_seen": "2026-12-19T16:30:14Z",
       "location": "Keyser, Mineral County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff (Project Mgr. III) of Production/Operations",
       "url": "https://www.adzuna.com/land/ad/6011222809?se=Xh4rhsn78RGfLuwQO5t2CQ&utm_medium=api&utm_source=f62da352&v=3A362B736E3FD1DC422CA2B2CD572A83FD3345F5"
     },
@@ -91403,6 +91499,17 @@
       "title": "Chief of Staff, Global Sales",
       "url": "https://www.adzuna.com/land/ad/5910991879?se=BoGcicHA8RGG747TTDN8rQ&utm_medium=api&utm_source=f62da352&v=00BB986E905F65577062C8095166BA80F2E703A5"
     },
+    "928ba5f168be2648": {
+      "company": "Moses/Weitzman Health System",
+      "first_seen": "2026-12-19T20:51:51Z",
+      "last_seen": "2026-12-19T20:51:51Z",
+      "location": "Middletown, Middlesex County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Assistant Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/6011223205?se=-p9cDe778RGyXvd8pZbabg&utm_medium=api&utm_source=f62da352&v=EF90A41D5D0E513ECD7FF09BCE9D9372141D4C27"
+    },
     "929196a186d72708": {
       "closed_at": "2026-08-06T08:31:27Z",
       "company": "Flex",
@@ -92255,6 +92362,17 @@
       "title": "Chief of Staff/Executive Assistant",
       "url": "https://www.adzuna.com/land/ad/5957107107?se=StsoTSzb8RGD5Iv7NVeOtg&utm_medium=api&utm_source=f62da352&v=BC2B3123A1097712C709ED879882A5E8828ECF18"
     },
+    "93f37a6db6f34554": {
+      "company": "Convergent Research",
+      "first_seen": "2026-12-19T20:51:51Z",
+      "last_seen": "2026-12-19T20:51:51Z",
+      "location": "Berkeley, Alameda County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Oath Technologies - Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/6011377080?se=-p9cDe778RGyXvd8pZbabg&utm_medium=api&utm_source=f62da352&v=E9799538F1B82FAFBFCF96F2F7692B6CE56D2720"
+    },
     "93f6a9df62329d6b": {
       "closed_at": "2026-08-01T13:14:19Z",
       "company": "Akamai Technologies, Inc.",
@@ -92602,6 +92720,17 @@
       "status": "closed",
       "title": "Chief of Staff and Business Transformation Consultant",
       "url": "https://www.adzuna.com/land/ad/5876335128?se=YC8guGas8RGjqK5wR4_nyg&utm_medium=api&utm_source=f62da352&v=DBDF30AE97DE11A8D6CD56272ACAC1EC7F18476D"
+    },
+    "9478fc70027af347": {
+      "company": "RTX",
+      "first_seen": "2026-12-19T20:51:51Z",
+      "last_seen": "2026-12-19T20:51:51Z",
+      "location": "US",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff & Business Integration Lead",
+      "url": "https://www.adzuna.com/land/ad/6010625561?se=Fm91Du778RGfLuwQO5t2CQ&utm_medium=api&utm_source=f62da352&v=D53762BF6ADD1DF7CE16D853FDD7E94CE41CAA82"
     },
     "9480e28b2d690ff6": {
       "closed_at": "2026-07-24T02:28:17Z",
@@ -93106,6 +93235,17 @@
       "status": "closed",
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5930137112?se=nFvjFE7J8RGM0Lzv7Y7D7g&utm_medium=api&utm_source=f62da352&v=B75E12A63413B89BFFDC4677680B3C3630EF0BFE"
+    },
+    "9581dc0b9ff7fdf9": {
+      "company": "Northrop Grumman",
+      "first_seen": "2026-12-19T20:51:51Z",
+      "last_seen": "2026-12-19T20:51:51Z",
+      "location": "Keyser, Mineral County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff (Project Mgr. III) of Production/Operations",
+      "url": "https://www.adzuna.com/land/ad/6011222809?se=-p9cDe778RGyXvd8pZbabg&utm_medium=api&utm_source=f62da352&v=3A362B736E3FD1DC422CA2B2CD572A83FD3345F5"
     },
     "9582601c69f4d58a": {
       "closed_at": "2026-09-30T21:51:23Z",
@@ -96983,6 +97123,17 @@
       "title": "Veterinarian - Area Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5857966047?se=4gQrzMKi8RGrBvooV1Y1sg&utm_medium=api&utm_source=f62da352&v=D235BF03294A79BA524B33651A0B82EB71B7DB26"
     },
+    "9c22a4ad22db7c7f": {
+      "company": "Northrop Grumman",
+      "first_seen": "2026-12-19T20:51:51Z",
+      "last_seen": "2026-12-19T20:51:51Z",
+      "location": "Roy, Weber County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff (Project Mgr. III) of Production/Operations",
+      "url": "https://www.adzuna.com/land/ad/6011219451?se=-p9cDe778RGyXvd8pZbabg&utm_medium=api&utm_source=f62da352&v=C34D1EE28C77AE23DAE5EE158934FE7346067517"
+    },
     "9c25188f54736543": {
       "closed_at": "2026-08-30T20:31:58Z",
       "company": "Indeed",
@@ -97826,7 +97977,7 @@
     "9d6b7c0e64c40f21": {
       "company": "Cohen & Steers",
       "first_seen": "2026-12-18T17:32:33Z",
-      "last_seen": "2026-12-19T16:30:14Z",
+      "last_seen": "2026-12-19T20:51:51Z",
       "location": "New York City, New York",
       "slug": "adzuna",
       "source": "adzuna",
@@ -99085,7 +99236,7 @@
     "9f74d9bf2304885a": {
       "company": "Capital One",
       "first_seen": "2026-12-19T16:30:14Z",
-      "last_seen": "2026-12-19T16:30:14Z",
+      "last_seen": "2026-12-19T20:51:51Z",
       "location": "Tysons Corner, Fairfax County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -100665,6 +100816,17 @@
       "title": "Chief of Staff, Search",
       "url": "https://www.adzuna.com/land/ad/5955625630?se=UGOx6mTa8RGdmdb_w80VAQ&utm_medium=api&utm_source=f62da352&v=604CE86CA1ED9B7533DCB17107BAC9A3207935DC"
     },
+    "a1c2fe4d78ee0263": {
+      "company": "Northrop Grumman",
+      "first_seen": "2026-12-19T20:51:51Z",
+      "last_seen": "2026-12-19T20:51:51Z",
+      "location": "Redstone Arsenal, Madison County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff (Project Mgr. III) of Production/Operations",
+      "url": "https://www.adzuna.com/land/ad/6011239963?se=-p9cDe778RGyXvd8pZbabg&utm_medium=api&utm_source=f62da352&v=21EB37CF7D74FFC713BF876082035097DF81B888"
+    },
     "a1c86680ba845ce2": {
       "closed_at": "2026-09-12T14:58:01Z",
       "company": "Rackspace Technology",
@@ -101784,7 +101946,7 @@
     "a376486084b0043e": {
       "company": "Scale AI",
       "first_seen": "2026-12-02T01:09:47Z",
-      "last_seen": "2026-12-19T16:30:14Z",
+      "last_seen": "2026-12-19T20:51:51Z",
       "location": "San Francisco, CA",
       "slug": "scaleai",
       "source": "greenhouse",
@@ -103172,6 +103334,17 @@
       "title": "Chief of Staff, GTM",
       "url": "https://www.adzuna.com/details/5887120484?utm_medium=api&utm_source=f62da352"
     },
+    "a5c9276124b73ee4": {
+      "company": "Kaiser Permanente",
+      "first_seen": "2026-12-19T20:51:51Z",
+      "last_seen": "2026-12-19T20:51:51Z",
+      "location": "Alameda Pt, Alameda County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff, Enterprise Strategy and Business Development",
+      "url": "https://www.adzuna.com/land/ad/6011162216?se=-p9cDe778RGyXvd8pZbabg&utm_medium=api&utm_source=f62da352&v=5CAE7517152E76CA590372C7F779190A9BD35BC1"
+    },
     "a5d4fd3eb9822a09": {
       "closed_at": "2026-09-24T03:06:30Z",
       "company": "RELX INC",
@@ -104311,6 +104484,17 @@
       "status": "closed",
       "title": "Physician / Family Practice / Oklahoma / Permanent / Family Medicine; Chief of Staff and Collaborative Physician. Job",
       "url": "https://www.adzuna.com/land/ad/5817905101?se=ZJqEgl6K8RGXg4cXG4EfVw&utm_medium=api&utm_source=f62da352&v=B4E1F25CB4CBD2DBF7A6CE436CAA18D0E7B48931"
+    },
+    "a7cc025311ce3f75": {
+      "company": "Johns Hopkins University",
+      "first_seen": "2026-12-19T20:51:51Z",
+      "last_seen": "2026-12-19T20:51:51Z",
+      "location": "Washington, D.C., US",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff, Center for Opportunity and Wealth Data (School of Government & Policy) - Staff",
+      "url": "https://www.adzuna.com/land/ad/6011214095?se=-p9cDe778RGyXvd8pZbabg&utm_medium=api&utm_source=f62da352&v=377675CE382047D2368D66D9AAD4A22BFA2A68B6"
     },
     "a7d9ff5aaacfe6ee": {
       "closed_at": "2026-10-02T04:00:46Z",
@@ -108143,7 +108327,7 @@
     "adc1251964d3fd8f": {
       "company": "Profound",
       "first_seen": "2026-12-18T11:57:58Z",
-      "last_seen": "2026-12-19T16:30:14Z",
+      "last_seen": "2026-12-19T20:51:51Z",
       "location": "New York City, New York",
       "slug": "adzuna",
       "source": "adzuna",
@@ -108258,6 +108442,17 @@
       "status": "closed",
       "title": "Veterinarian - Area Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5823969547?se=5u8y5duN8RGNzO_fQd9OLg&utm_medium=api&utm_source=f62da352&v=78722F9F6D20AEFB684BF1D2C4EBA4C93CB678C6"
+    },
+    "adf9c30473f6472f": {
+      "company": "Northrop Grumman",
+      "first_seen": "2026-12-19T20:51:51Z",
+      "last_seen": "2026-12-19T20:51:51Z",
+      "location": "Hamel, Hennepin County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff (Project Mgr. III) of Production/Operations",
+      "url": "https://www.adzuna.com/land/ad/6011244482?se=-p9cDe778RGyXvd8pZbabg&utm_medium=api&utm_source=f62da352&v=182CD83510E9F17152F148995119A6038AC497B5"
     },
     "adfb0ad614608c43": {
       "closed_at": "2026-07-24T02:28:17Z",
@@ -110446,7 +110641,7 @@
     "b1caf99d3b7522cf": {
       "company": "Langley Credit Union",
       "first_seen": "2026-12-18T17:32:33Z",
-      "last_seen": "2026-12-19T16:30:14Z",
+      "last_seen": "2026-12-19T20:51:51Z",
       "location": "Newport News, Newport News City",
       "slug": "adzuna",
       "source": "adzuna",
@@ -112843,13 +113038,14 @@
       "url": "https://www.adzuna.com/details/5833715858?utm_medium=api&utm_source=f62da352"
     },
     "b55c3eee0743527b": {
+      "closed_at": "2026-12-19T20:51:51Z",
       "company": "Northrop Grumman",
       "first_seen": "2026-12-19T16:30:14Z",
       "last_seen": "2026-12-19T16:30:14Z",
       "location": "Hamel, Hennepin County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff (Project Mgr. III) of Production/Operations",
       "url": "https://www.adzuna.com/land/ad/6011244482?se=Xh4rhsn78RGfLuwQO5t2CQ&utm_medium=api&utm_source=f62da352&v=182CD83510E9F17152F148995119A6038AC497B5"
     },
@@ -114054,13 +114250,14 @@
       "url": "https://www.adzuna.com/land/ad/5937417518?se=Urgu_AjO8RG63PjGJbSVLw&utm_medium=api&utm_source=f62da352&v=9DB247B9243A5F69CDEB538A2F6E277714BC848D"
     },
     "b71451e8f59cd059": {
+      "closed_at": "2026-12-19T20:51:51Z",
       "company": "RTX",
       "first_seen": "2026-12-19T16:30:14Z",
       "last_seen": "2026-12-19T16:30:14Z",
       "location": "US",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff & Business Integration Lead",
       "url": "https://www.adzuna.com/land/ad/6010625561?se=VJ6Lh8n78RGV-5U-CWbxGA&utm_medium=api&utm_source=f62da352&v=D53762BF6ADD1DF7CE16D853FDD7E94CE41CAA82"
     },
@@ -114331,7 +114528,7 @@
     "b779daadf8cf114c": {
       "company": "Medtronic",
       "first_seen": "2026-12-19T11:28:30Z",
-      "last_seen": "2026-12-19T16:30:14Z",
+      "last_seen": "2026-12-19T20:51:51Z",
       "location": "Fridley, Anoka County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -114832,13 +115029,14 @@
       "url": "https://www.adzuna.com/land/ad/5900509621?se=DNuzs4-68RGrGLepcG1BZw&utm_medium=api&utm_source=f62da352&v=22BD13C48557C6B4669E368DAD60362895BB7A77"
     },
     "b86a0f6fcb33552f": {
+      "closed_at": "2026-12-19T20:51:51Z",
       "company": "Northrop Grumman",
       "first_seen": "2026-12-19T16:30:14Z",
       "last_seen": "2026-12-19T16:30:14Z",
       "location": "Mesa, Maricopa County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff (Project Mgr. III) of Production/Operations",
       "url": "https://www.adzuna.com/land/ad/6011248293?se=Xh4rhsn78RGfLuwQO5t2CQ&utm_medium=api&utm_source=f62da352&v=7110EEA793AA20A4D2053B6C24E38C071EDC8196"
     },
@@ -116019,13 +116217,14 @@
       "url": "https://www.adzuna.com/land/ad/5809394226?se=ZpGbz6aF8RGd5oc3a39PRg&utm_medium=api&utm_source=f62da352&v=B7149BA0389C5461583CA3D246BCB4F6F9BB9D36"
     },
     "ba5d54fde049d94d": {
+      "closed_at": "2026-12-19T20:51:51Z",
       "company": "Northrop Grumman",
       "first_seen": "2026-12-19T16:30:14Z",
       "last_seen": "2026-12-19T16:30:14Z",
       "location": "Redstone Arsenal, Madison County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff (Project Mgr. III) of Production/Operations",
       "url": "https://www.adzuna.com/land/ad/6011239963?se=Xh4rhsn78RGfLuwQO5t2CQ&utm_medium=api&utm_source=f62da352&v=21EB37CF7D74FFC713BF876082035097DF81B888"
     },
@@ -119642,13 +119841,14 @@
       "url": "https://www.adzuna.com/land/ad/5874443342?se=ljhw9f-q8RGoE9oKHnKTsA&utm_medium=api&utm_source=f62da352&v=7B6E10B085DE1A812CCF6D2833D93FC4224DB6C2"
     },
     "bf9bf6392e5a093f": {
+      "closed_at": "2026-12-19T20:51:51Z",
       "company": "RTX Corporation",
       "first_seen": "2026-12-19T16:30:14Z",
       "last_seen": "2026-12-19T16:30:14Z",
       "location": "Tucson, Pima County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff & Business Integration Lead",
       "url": "https://www.adzuna.com/land/ad/6011249191?se=Xh4rhsn78RGfLuwQO5t2CQ&utm_medium=api&utm_source=f62da352&v=76A1EA8FFF2DDFE5EA31A30E478D87C7767B03D7"
     },
@@ -120553,13 +120753,14 @@
       "url": "https://www.adzuna.com/details/6009191859?utm_medium=api&utm_source=f62da352"
     },
     "c0f64279d24db8ef": {
+      "closed_at": "2026-12-19T20:51:51Z",
       "company": "Banfield Pet Hospital",
       "first_seen": "2026-12-19T16:30:14Z",
       "last_seen": "2026-12-19T16:30:14Z",
       "location": "Flatbush, Brooklyn",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Area Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/6011208025?se=Xh4rhsn78RGfLuwQO5t2CQ&utm_medium=api&utm_source=f62da352&v=3E623F39599B539C635169D189AE2DFB0FBBE4B2"
     },
@@ -122292,13 +122493,14 @@
       "url": "https://www.adzuna.com/land/ad/5937866238?se=eKCp2zbO8RGI4JqSWCEq_A&utm_medium=api&utm_source=f62da352&v=59882FADDB9CD78D069AE63F149A84593DD630D5"
     },
     "c3c21c9b18262d57": {
+      "closed_at": "2026-12-19T20:51:51Z",
       "company": "Peak Support LLC",
       "first_seen": "2026-12-19T16:30:14Z",
       "last_seen": "2026-12-19T16:30:14Z",
       "location": "Cambridge, Middlesex County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff | Honduras",
       "url": "https://www.adzuna.com/land/ad/6011357969?se=Xh4rhsn78RGfLuwQO5t2CQ&utm_medium=api&utm_source=f62da352&v=24E7AA1921351C74CA7D1B3A329EB306A66D9FBA"
     },
@@ -122458,6 +122660,17 @@
       "title": "Client Onboarding - Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5963681726?se=fPj6fu7e8RG0NsbUZx0nZA&utm_medium=api&utm_source=f62da352&v=F59FA5AF66587D028BE791C57FD01B4310404BE9"
     },
+    "c3fa80f8d018cd6a": {
+      "company": "Banfield Pet Hospital",
+      "first_seen": "2026-12-19T20:51:51Z",
+      "last_seen": "2026-12-19T20:51:51Z",
+      "location": "Flatbush, Brooklyn",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Area Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/6011208025?se=-p9cDe778RGyXvd8pZbabg&utm_medium=api&utm_source=f62da352&v=3E623F39599B539C635169D189AE2DFB0FBBE4B2"
+    },
     "c3fac7281148bb40": {
       "closed_at": "2026-12-17T04:38:13Z",
       "company": "Oracle",
@@ -122541,6 +122754,17 @@
       "status": "closed",
       "title": "Associate Chief of Staff for Spinal Cord Injury - St. Louis, MO - 54 Days Paid Time Off!",
       "url": "https://www.adzuna.com/land/ad/5853317535?se=pltzMVif8RGU6LIjyaRnwA&utm_medium=api&utm_source=f62da352&v=338FF1D78D4779BB7045CA7EB3EEC8354286D28D"
+    },
+    "c41bb03c93f22724": {
+      "company": "CoreWeave",
+      "first_seen": "2026-12-19T20:51:51Z",
+      "last_seen": "2026-12-19T20:51:51Z",
+      "location": "Sunnyvale, Santa Clara County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff, IaaS and Compute Architecture",
+      "url": "https://www.adzuna.com/land/ad/6011041405?se=Fm91Du778RGfLuwQO5t2CQ&utm_medium=api&utm_source=f62da352&v=8AD202A5DDB6585047CDE14BBA86D4D6723D1DDD"
     },
     "c42d9867044c68b2": {
       "closed_at": "2026-09-23T21:03:39Z",
@@ -124559,13 +124783,14 @@
       "url": "https://www.adzuna.com/details/5896820116?utm_medium=api&utm_source=f62da352"
     },
     "c70c6e41fdda5b68": {
+      "closed_at": "2026-12-19T20:51:51Z",
       "company": "Northrop Grumman",
       "first_seen": "2026-12-19T16:30:14Z",
       "last_seen": "2026-12-19T16:30:14Z",
       "location": "Huntsville, Madison County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff (Project Mgr. III) of Production/Operations",
       "url": "https://www.adzuna.com/land/ad/6009655906?se=HEd-iMn78RG-BPkgZMdvLA&utm_medium=api&utm_source=f62da352&v=4307259F21EDE8E8A5B7701577FDDFF828C0F2C0"
     },
@@ -125492,6 +125717,17 @@
       "status": "closed",
       "title": "Senior Director, Chief of Staff, E&I Technology",
       "url": "https://www.adzuna.com/land/ad/5942193070?se=ZuK7d_rR8RGTmpORxmRtzw&utm_medium=api&utm_source=f62da352&v=88AC1CA537B5A1B573FA2736F3B9028C8877B004"
+    },
+    "c8bbcf69e41423bc": {
+      "company": "Northrop Grumman",
+      "first_seen": "2026-12-19T20:51:51Z",
+      "last_seen": "2026-12-19T20:51:51Z",
+      "location": "Mesa, Maricopa County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff (Project Mgr. III) of Production/Operations",
+      "url": "https://www.adzuna.com/land/ad/6011248293?se=-p9cDe778RGyXvd8pZbabg&utm_medium=api&utm_source=f62da352&v=7110EEA793AA20A4D2053B6C24E38C071EDC8196"
     },
     "c8c647a01c41530b": {
       "closed_at": "2026-07-25T08:02:57Z",
@@ -128362,13 +128598,14 @@
       "url": "https://www.adzuna.com/land/ad/5889757112?se=FFFkWBO08RGG797_AW7uWA&utm_medium=api&utm_source=f62da352&v=549D4E51EB043ABB94FA64CAD3367E91A3175960"
     },
     "cd9431dfda03ba63": {
+      "closed_at": "2026-12-19T20:51:51Z",
       "company": "CoreWeave",
       "first_seen": "2026-12-19T16:30:14Z",
       "last_seen": "2026-12-19T16:30:14Z",
       "location": "Sunnyvale, Santa Clara County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff, IaaS and Compute Architecture",
       "url": "https://www.adzuna.com/land/ad/6011041405?se=VJ6Lh8n78RGV-5U-CWbxGA&utm_medium=api&utm_source=f62da352&v=8AD202A5DDB6585047CDE14BBA86D4D6723D1DDD"
     },
@@ -129995,7 +130232,7 @@
     "d037e45164af60e2": {
       "company": "TAIT Towers",
       "first_seen": "2026-12-19T16:30:14Z",
-      "last_seen": "2026-12-19T16:30:14Z",
+      "last_seen": "2026-12-19T20:51:51Z",
       "location": "Lime Rock, Lancaster County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -132932,13 +133169,14 @@
       "url": "https://www.adzuna.com/land/ad/5935755329?se=lJgR2_3M8RG8ks6bnsnNHA&utm_medium=api&utm_source=f62da352&v=86A4DDD64F952C69ABCF28FBE038E9EEDAD3FA4E"
     },
     "d4e64c50550e76e6": {
+      "closed_at": "2026-12-19T20:51:51Z",
       "company": "Johns Hopkins University",
       "first_seen": "2026-12-19T16:30:14Z",
       "last_seen": "2026-12-19T16:30:14Z",
       "location": "Washington, D.C., US",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff, Center for Opportunity and Wealth Data (School of Government & Policy) - Staff",
       "url": "https://www.adzuna.com/land/ad/6011214095?se=Xh4rhsn78RGfLuwQO5t2CQ&utm_medium=api&utm_source=f62da352&v=377675CE382047D2368D66D9AAD4A22BFA2A68B6"
     },
@@ -137841,7 +138079,7 @@
     "dc91fa2a7c31a906": {
       "company": "Releady",
       "first_seen": "2026-12-19T16:30:14Z",
-      "last_seen": "2026-12-19T16:30:14Z",
+      "last_seen": "2026-12-19T20:51:51Z",
       "location": "Seattle, King County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -142050,13 +142288,14 @@
       "url": "https://www.adzuna.com/land/ad/5823968152?se=5u8y5duN8RGNzO_fQd9OLg&utm_medium=api&utm_source=f62da352&v=C1B2F77815501D0D43295D050BD9BC9EDF87EBCD"
     },
     "e325db80f82d4ea4": {
+      "closed_at": "2026-12-19T20:51:51Z",
       "company": "Kaiser Permanente",
       "first_seen": "2026-12-19T16:30:14Z",
       "last_seen": "2026-12-19T16:30:14Z",
       "location": "Alameda Pt, Alameda County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff, Enterprise Strategy and Business Development",
       "url": "https://www.adzuna.com/land/ad/6011162216?se=Xh4rhsn78RGfLuwQO5t2CQ&utm_medium=api&utm_source=f62da352&v=5CAE7517152E76CA590372C7F779190A9BD35BC1"
     },
@@ -146203,7 +146442,7 @@
     "e98d700657bf52a9": {
       "company": "Northrop Grumman",
       "first_seen": "2026-12-19T16:30:14Z",
-      "last_seen": "2026-12-19T16:30:14Z",
+      "last_seen": "2026-12-19T20:51:51Z",
       "location": "Tysons Corner, Fairfax County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -146466,7 +146705,7 @@
     "e9d2510fe882a4bb": {
       "company": "Capital One",
       "first_seen": "2026-12-19T16:30:14Z",
-      "last_seen": "2026-12-19T16:30:14Z",
+      "last_seen": "2026-12-19T20:51:51Z",
       "location": "Capitol, Richmond",
       "slug": "adzuna",
       "source": "adzuna",
@@ -154443,13 +154682,14 @@
       "url": "https://www.adzuna.com/land/ad/5996017955?se=IveJJpn08RGr9J_Aa0U-YQ&utm_medium=api&utm_source=f62da352&v=70549B1079FE8980D2D53A07977275E0B5C24469"
     },
     "f6b783246f7c849b": {
+      "closed_at": "2026-12-19T20:51:51Z",
       "company": "Peak Support LLC",
       "first_seen": "2026-12-19T16:30:14Z",
       "last_seen": "2026-12-19T16:30:14Z",
       "location": "Cambridge, Middlesex County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff | Colombia",
       "url": "https://www.adzuna.com/land/ad/6010557682?se=HEd-iMn78RG-BPkgZMdvLA&utm_medium=api&utm_source=f62da352&v=A486364DCCEC284E3569214594C2FEAFD6184DED"
     },
@@ -158089,6 +158329,17 @@
       "title": "Chief of Staff, IT Business Systems & Digital Employee Experience",
       "url": "https://www.adzuna.com/land/ad/5892717998?se=6htr0rO18RGhpt24NKnzbw&utm_medium=api&utm_source=f62da352&v=8F58BDF5C4CEA294EE8ECA6A3DB626BAF91C5065"
     },
+    "fc269ad345777c31": {
+      "company": "RTX Corporation",
+      "first_seen": "2026-12-19T20:51:51Z",
+      "last_seen": "2026-12-19T20:51:51Z",
+      "location": "Tucson, Pima County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff & Business Integration Lead",
+      "url": "https://www.adzuna.com/land/ad/6011249191?se=-p9cDe778RGyXvd8pZbabg&utm_medium=api&utm_source=f62da352&v=76A1EA8FFF2DDFE5EA31A30E478D87C7767B03D7"
+    },
     "fc302735e2abe560": {
       "closed_at": "2026-08-13T07:22:34Z",
       "company": "Preference Model",
@@ -160550,5 +160801,5 @@
       "url": "https://www.adzuna.com/details/5816410970?utm_medium=api&utm_source=f62da352"
     }
   },
-  "last_run": "2026-12-19T16:30:14Z"
+  "last_run": "2026-12-19T20:51:51Z"
 }
