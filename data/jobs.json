@@ -5124,7 +5124,7 @@
     "07fe04f4a24d497f": {
       "company": "Leidos",
       "first_seen": "2026-12-25T22:28:01Z",
-      "last_seen": "2026-12-26T21:22:20Z",
+      "last_seen": "2026-12-27T04:16:35Z",
       "location": "Reston, Fairfax County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -8219,7 +8219,7 @@
     "0c76309e0d5ebb69": {
       "company": "Basepath Health",
       "first_seen": "2026-12-24T22:28:22Z",
-      "last_seen": "2026-12-26T21:22:20Z",
+      "last_seen": "2026-12-27T04:16:35Z",
       "location": "New York City, New York",
       "slug": "adzuna",
       "source": "adzuna",
@@ -10990,7 +10990,7 @@
     "10c3bb11450cf754": {
       "company": "Green Key Resources",
       "first_seen": "2026-12-25T22:28:01Z",
-      "last_seen": "2026-12-26T21:22:20Z",
+      "last_seen": "2026-12-27T04:16:35Z",
       "location": "Stamford, Fairfield County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -12621,7 +12621,7 @@
     "138b71d0a1122765": {
       "company": "Banfield Pet Hospital",
       "first_seen": "2026-12-25T22:28:01Z",
-      "last_seen": "2026-12-26T21:22:20Z",
+      "last_seen": "2026-12-27T04:16:35Z",
       "location": "US",
       "slug": "adzuna",
       "source": "adzuna",
@@ -27354,13 +27354,14 @@
       "url": "https://www.adzuna.com/land/ad/5886738184?se=3rFyKUey8RGPhZDySvILTw&utm_medium=api&utm_source=f62da352&v=85952BE1AE4E013EB6015D47E5D8A63D41F8C6C9"
     },
     "2b6009005c92dcb7": {
+      "closed_at": "2026-12-27T04:16:35Z",
       "company": "Jobot",
       "first_seen": "2026-12-26T21:22:20Z",
       "last_seen": "2026-12-26T21:22:20Z",
       "location": "Flatbush, Brooklyn",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/6020595699?se=zqiwenIB8hGZYdK6z4Ms1g&utm_medium=api&utm_source=f62da352&v=04F18B98D3E924AFC1C56B4CE4DC0E5C6A1F626E"
     },
@@ -31963,7 +31964,7 @@
     "325170c3abdcfd32": {
       "company": "Banfield Pet Hospital",
       "first_seen": "2026-12-25T22:28:01Z",
-      "last_seen": "2026-12-26T21:22:20Z",
+      "last_seen": "2026-12-27T04:16:35Z",
       "location": "Chantilly, Fairfax County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -41586,7 +41587,7 @@
     "408773c59fbc6f2c": {
       "company": "Vetcor",
       "first_seen": "2026-12-25T22:28:01Z",
-      "last_seen": "2026-12-26T21:22:20Z",
+      "last_seen": "2026-12-27T04:16:35Z",
       "location": "Ashland, Middlesex County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -47909,7 +47910,7 @@
     "4a5a9b7e0b42fa0d": {
       "company": "Multiplier",
       "first_seen": "2026-12-25T22:28:01Z",
-      "last_seen": "2026-12-26T21:22:20Z",
+      "last_seen": "2026-12-27T04:16:35Z",
       "location": "Castro District, San Francisco",
       "slug": "adzuna",
       "source": "adzuna",
@@ -48160,7 +48161,7 @@
     "4ad52f9512ed3d2d": {
       "company": "Kaiser Permanente",
       "first_seen": "2026-12-25T22:28:01Z",
-      "last_seen": "2026-12-26T21:22:20Z",
+      "last_seen": "2026-12-27T04:16:35Z",
       "location": "Alameda Pt, Alameda County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -66567,7 +66568,7 @@
     "6826cc94ba6cb0be": {
       "company": "Acxiom",
       "first_seen": "2026-12-26T21:22:20Z",
-      "last_seen": "2026-12-26T21:22:20Z",
+      "last_seen": "2026-12-27T04:16:35Z",
       "location": "Tarrytown, Travis County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -92642,7 +92643,7 @@
     "9171272865c7bb5f": {
       "company": "Banfield Pet Hospital",
       "first_seen": "2026-12-25T22:28:01Z",
-      "last_seen": "2026-12-26T21:22:20Z",
+      "last_seen": "2026-12-27T04:16:35Z",
       "location": "Fairfax, Fairfax County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -96361,7 +96362,7 @@
     "97120c4f1b2dcf65": {
       "company": "Vetcor",
       "first_seen": "2026-12-25T22:28:01Z",
-      "last_seen": "2026-12-26T21:22:20Z",
+      "last_seen": "2026-12-27T04:16:35Z",
       "location": "Newport, Penobscot County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -99564,7 +99565,7 @@
     "9c30783faaeaf443": {
       "company": "Aescape",
       "first_seen": "2026-12-26T12:24:52Z",
-      "last_seen": "2026-12-26T21:22:20Z",
+      "last_seen": "2026-12-27T04:16:35Z",
       "location": "New York City, New York",
       "slug": "adzuna",
       "source": "adzuna",
@@ -101432,6 +101433,17 @@
       "title": "Chief of Staff (Project Mgr. III) of Production/Operations",
       "url": "https://www.adzuna.com/land/ad/6011219451?se=0idkpEj98RGyMagwGNGV9w&utm_medium=api&utm_source=f62da352&v=C34D1EE28C77AE23DAE5EE158934FE7346067517"
     },
+    "9f050e8ee95591ab": {
+      "company": "Jobot",
+      "first_seen": "2026-12-27T04:16:35Z",
+      "last_seen": "2026-12-27T04:16:35Z",
+      "location": "Flatbush, Brooklyn",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/6020595699?se=qGVSWKwB8hG9T98GgRMdPQ&utm_medium=api&utm_source=f62da352&v=04F18B98D3E924AFC1C56B4CE4DC0E5C6A1F626E"
+    },
     "9f05175b18732096": {
       "closed_at": "2026-10-19T12:06:03Z",
       "company": "Datavant",
@@ -102503,7 +102515,7 @@
     "a0bcba9e7b85b3c1": {
       "company": "Iterative Health",
       "first_seen": "2026-12-24T22:28:22Z",
-      "last_seen": "2026-12-26T21:22:20Z",
+      "last_seen": "2026-12-27T04:16:35Z",
       "location": "New York City, New York",
       "slug": "adzuna",
       "source": "adzuna",
@@ -104362,7 +104374,7 @@
     "a35f633df1641f61": {
       "company": "Banfield Pet Hospital",
       "first_seen": "2026-12-26T21:22:20Z",
-      "last_seen": "2026-12-26T21:22:20Z",
+      "last_seen": "2026-12-27T04:16:35Z",
       "location": "Old Sixth Ward, Houston",
       "slug": "adzuna",
       "source": "adzuna",
@@ -104457,7 +104469,7 @@
     "a376486084b0043e": {
       "company": "Scale AI",
       "first_seen": "2026-12-02T01:09:47Z",
-      "last_seen": "2026-12-26T21:22:20Z",
+      "last_seen": "2026-12-27T04:16:35Z",
       "location": "San Francisco, CA",
       "slug": "scaleai",
       "source": "greenhouse",
@@ -104840,7 +104852,7 @@
     "a4046a002254cb1c": {
       "company": "Southern California Edison",
       "first_seen": "2026-12-25T22:28:01Z",
-      "last_seen": "2026-12-26T21:22:20Z",
+      "last_seen": "2026-12-27T04:16:35Z",
       "location": "Azusa, Los Angeles County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -123883,7 +123895,7 @@
     "c12cd6757f3104c5": {
       "company": "Banfield Pet Hospital",
       "first_seen": "2026-12-26T21:22:20Z",
-      "last_seen": "2026-12-26T21:22:20Z",
+      "last_seen": "2026-12-27T04:16:35Z",
       "location": "Calico Ridge, Clark County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -128562,7 +128574,7 @@
     "c87163de9bccae8c": {
       "company": "HBox",
       "first_seen": "2026-12-24T13:13:17Z",
-      "last_seen": "2026-12-26T21:22:20Z",
+      "last_seen": "2026-12-27T04:16:35Z",
       "location": "Dallas, Texas",
       "slug": "adzuna",
       "source": "adzuna",
@@ -131009,7 +131021,7 @@
     "cc71ceca8157c9ae": {
       "company": "RTX Corporation",
       "first_seen": "2026-12-26T21:22:20Z",
-      "last_seen": "2026-12-26T21:22:20Z",
+      "last_seen": "2026-12-27T04:16:35Z",
       "location": "Mckinney, Collin County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -131608,7 +131620,7 @@
     "cd52e0b754df2fcd": {
       "company": "Clera",
       "first_seen": "2026-12-24T22:28:22Z",
-      "last_seen": "2026-12-26T21:22:20Z",
+      "last_seen": "2026-12-27T04:16:35Z",
       "location": "San Francisco, California",
       "slug": "adzuna",
       "source": "adzuna",
@@ -136083,7 +136095,7 @@
     "d42959497459e617": {
       "company": "Servco",
       "first_seen": "2026-12-25T22:28:01Z",
-      "last_seen": "2026-12-26T21:22:20Z",
+      "last_seen": "2026-12-27T04:16:35Z",
       "location": "Honolulu, Hawaii",
       "slug": "adzuna",
       "source": "adzuna",
@@ -140486,7 +140498,7 @@
     "dafea386b107555e": {
       "company": "Reserv",
       "first_seen": "2026-12-24T13:13:17Z",
-      "last_seen": "2026-12-26T21:22:20Z",
+      "last_seen": "2026-12-27T04:16:35Z",
       "location": "Atlanta, Fulton County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -147419,13 +147431,14 @@
       "url": "https://www.adzuna.com/land/ad/5869144558?se=oqTBHNan8RGAquma5vUeHg&utm_medium=api&utm_source=f62da352&v=DDD7F69342A0E06439CEB2111299FB8630BDB989"
     },
     "e57ff63b5c9afb61": {
+      "closed_at": "2026-12-27T04:16:35Z",
       "company": "Ishita Interiors",
       "first_seen": "2026-12-26T21:22:20Z",
       "last_seen": "2026-12-26T21:22:20Z",
       "location": "Asheville, Buncombe County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief Of Staff",
       "url": "https://www.adzuna.com/land/ad/6021992893?se=poLNeXIB8hGZYdK6z4Ms1g&utm_medium=api&utm_source=f62da352&v=995855DAC53242260B7A0DBE3DEFF5EFADD9E69B"
     },
@@ -155637,6 +155650,17 @@
       "title": "Veterinarian - Area Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5874229609?se=ftd-9v-q8RG0cofmL8cPtg&utm_medium=api&utm_source=f62da352&v=5522497C1F290B614095B64D68472E87066481CF"
     },
+    "f21794d6a477366f": {
+      "company": "Ishita Interiors",
+      "first_seen": "2026-12-27T04:16:35Z",
+      "last_seen": "2026-12-27T04:16:35Z",
+      "location": "Asheville, Buncombe County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief Of Staff",
+      "url": "https://www.adzuna.com/land/ad/6021992893?se=vodcV6wB8hGrNPbnLZLSeA&utm_medium=api&utm_source=f62da352&v=995855DAC53242260B7A0DBE3DEFF5EFADD9E69B"
+    },
     "f21cffa99098f191": {
       "closed_at": "2026-09-24T03:06:30Z",
       "company": "RELX INC",
@@ -156624,7 +156648,7 @@
     "f367e452a730631c": {
       "company": "Banfield Pet Hospital",
       "first_seen": "2026-12-25T22:28:01Z",
-      "last_seen": "2026-12-26T21:22:20Z",
+      "last_seen": "2026-12-27T04:16:35Z",
       "location": "Sterling, Loudoun County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -164279,7 +164303,7 @@
     "ff569488ca5f06cf": {
       "company": "Banfield Pet Hospital",
       "first_seen": "2026-12-25T22:28:01Z",
-      "last_seen": "2026-12-26T21:22:20Z",
+      "last_seen": "2026-12-27T04:16:35Z",
       "location": "Gainesville, Prince William County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -164768,5 +164792,5 @@
       "url": "https://www.adzuna.com/details/5816410970?utm_medium=api&utm_source=f62da352"
     }
   },
-  "last_run": "2026-12-26T21:22:20Z"
+  "last_run": "2026-12-27T04:16:35Z"
 }
