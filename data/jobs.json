@@ -94,13 +94,14 @@
       "url": "https://www.adzuna.com/details/5807905469?utm_medium=api&utm_source=f62da352"
     },
     "0025e3f835bbc557": {
+      "closed_at": "2027-01-01T05:19:42Z",
       "company": "Washington Metropolitan Area Transit Authority",
       "first_seen": "2026-12-31T13:52:46Z",
       "last_seen": "2026-12-31T23:08:38Z",
       "location": "Bethesda, Montgomery County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Executive Administrative Specialist- Chief of Staff",
       "url": "https://www.adzuna.com/details/6026556073?utm_medium=api&utm_source=f62da352"
     },
@@ -6155,7 +6156,7 @@
     "0940cd0912d94c4e": {
       "company": "Mayo Clinic",
       "first_seen": "2026-12-31T13:52:46Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "Rochester, Olmsted County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -6358,7 +6359,7 @@
     "0989165474b41029": {
       "company": "Warren Whitney",
       "first_seen": "2026-12-31T13:52:46Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "Saunders, Richmond",
       "slug": "adzuna",
       "source": "adzuna",
@@ -8261,6 +8262,17 @@
       "status": "closed",
       "title": "Head of Global Customer Operations Strategy & Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5895117853?se=Fk5hlWi38RG0s7xl9OR6fQ&utm_medium=api&utm_source=f62da352&v=F4F939416CCD0E3B5F5FA85D0546271D96FA9DAE"
+    },
+    "0c760601869fe6d6": {
+      "company": "Department of Veterans Affairs",
+      "first_seen": "2027-01-01T05:19:42Z",
+      "last_seen": "2027-01-01T05:19:42Z",
+      "location": "Montrose, Westchester County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Associate Chief of Staff - Geriatrics and Rehabilitation",
+      "url": "https://www.adzuna.com/land/ad/6025724333?se=OOTa_aIF8hGw-pciHe5FFg&utm_medium=api&utm_source=f62da352&v=46A84CC7F140000CDD60A3ECAECAD3C8E15E7AEA"
     },
     "0c76309e0d5ebb69": {
       "closed_at": "2026-12-30T04:54:23Z",
@@ -15585,7 +15597,7 @@
     "183239df42aa5a9f": {
       "company": "Washington Metropolitan Area Transit Authority",
       "first_seen": "2026-12-31T13:52:46Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "Ashburn, Loudoun County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -17000,7 +17012,7 @@
     "1ab1b319238f2456": {
       "company": "Lyft",
       "first_seen": "2026-12-30T13:39:09Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "San Francisco, California",
       "slug": "adzuna",
       "source": "adzuna",
@@ -17731,7 +17743,7 @@
     "1be9c2fcbd59a6fc": {
       "company": "Magma Space",
       "first_seen": "2026-12-30T13:39:09Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "Washington, Washington, D.C.",
       "slug": "adzuna",
       "source": "adzuna",
@@ -18690,7 +18702,7 @@
     "1d64064003036703": {
       "company": "Arrow",
       "first_seen": "2026-12-30T13:39:09Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "Phoenix, Maricopa County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -20221,6 +20233,17 @@
       "status": "closed",
       "title": "Area Chief of Staff Veterinarian",
       "url": "https://www.adzuna.com/land/ad/5837401396?se=rqRx4X-W8RGZjegz1di2Mg&utm_medium=api&utm_source=f62da352&v=AB41092D812824C1087845ABEAD74BDBEF6FD8A3"
+    },
+    "20117897aa4d2ba9": {
+      "company": "Washington Metropolitan Area Transit Authority",
+      "first_seen": "2027-01-01T05:19:42Z",
+      "last_seen": "2027-01-01T05:19:42Z",
+      "location": "South Bowie, Prince George's County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Executive Administrative Specialist- Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/6026556040?se=UKng_KIF8hGbVKIODjX_Zg&utm_medium=api&utm_source=f62da352&v=8ECA0B1A6D3D8A8C509D493E6FCB2FD59A1D9BFD"
     },
     "2012dc6174b18bdb": {
       "closed_at": "2026-08-23T06:35:58Z",
@@ -21937,6 +21960,17 @@
       "status": "closed",
       "title": "Executive Director, Total Rewards Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/6002097846?se=bqaWpB748RGugtiT6C-TpQ&utm_medium=api&utm_source=f62da352&v=89E775358DFFD5D733EA927C05099708B036BEA1"
+    },
+    "22dd5d090f586849": {
+      "company": "Washington Metropolitan Area Transit Authority",
+      "first_seen": "2027-01-01T05:19:42Z",
+      "last_seen": "2027-01-01T05:19:42Z",
+      "location": "Riverdale, Prince George's County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Executive Administrative Specialist- Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/6026556080?se=UKng_KIF8hGbVKIODjX_Zg&utm_medium=api&utm_source=f62da352&v=ED5F481BB55CB041C757C56AC555A7E03A5F975D"
     },
     "22e557870c9406d2": {
       "closed_at": "2026-11-20T23:39:38Z",
@@ -26105,7 +26139,7 @@
     "295d302c21cc257a": {
       "company": "Acquired Data Solutions",
       "first_seen": "2026-12-30T13:39:09Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "Washington, Washington, D.C.",
       "slug": "adzuna",
       "source": "adzuna",
@@ -29545,6 +29579,17 @@
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5975599683?se=Dppn2ADn8RGxaphH8dh4sw&utm_medium=api&utm_source=f62da352&v=42A88C3E888CF72F79910385C60D06B4B993E633"
     },
+    "2e968d5219176227": {
+      "company": "Washington Metropolitan Area Transit Authority",
+      "first_seen": "2027-01-01T05:19:42Z",
+      "last_seen": "2027-01-01T05:19:42Z",
+      "location": "Martins Additions, Montgomery County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Executive Administrative Specialist- Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/6026556072?se=UKng_KIF8hGbVKIODjX_Zg&utm_medium=api&utm_source=f62da352&v=102E7FC7A0E5A822BF9E500215C7D7EC9B0A16BC"
+    },
     "2e98e173828c2809": {
       "closed_at": "2026-09-05T09:56:29Z",
       "company": "Lindblad Expeditions",
@@ -29812,7 +29857,7 @@
     "2f145366ba6f3b3c": {
       "company": "Providence",
       "first_seen": "2026-12-31T04:58:32Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "Renton, King County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -33684,6 +33729,17 @@
       "title": "Director, Chief of Staff - Enterprise Finance Planning",
       "url": "https://www.adzuna.com/land/ad/5918826939?se=JPhkehbD8RGSdsiqONmNKg&utm_medium=api&utm_source=f62da352&v=CCC91F0D4C6C18800B9F0CCECF348709C8DE7687"
     },
+    "34d46546a8bf4ca5": {
+      "company": "Washington Metropolitan Area Transit Authority",
+      "first_seen": "2027-01-01T05:19:42Z",
+      "last_seen": "2027-01-01T05:19:42Z",
+      "location": "Chillum, Prince George's County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Executive Administrative Specialist- Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/6026556056?se=UKng_KIF8hGbVKIODjX_Zg&utm_medium=api&utm_source=f62da352&v=E4F8823ECE9B05B8DC9763C84D2B867C6B07A530"
+    },
     "34d59649c64ae55c": {
       "closed_at": "2026-11-20T14:52:34Z",
       "company": "Coinbase",
@@ -35931,7 +35987,7 @@
     "38116e91f52c7b17": {
       "company": "Washington Metropolitan Area Transit Authority",
       "first_seen": "2026-12-31T13:52:46Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "Jefferson Manor, Fairfax County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -36338,7 +36394,7 @@
     "38a23fb795dc9135": {
       "company": "Wmata",
       "first_seen": "2026-12-31T04:58:32Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "Washington, D.C., US",
       "slug": "adzuna",
       "source": "adzuna",
@@ -37690,6 +37746,17 @@
       "title": "Chief of Staff, CRO - Remote",
       "url": "https://www.adzuna.com/land/ad/5861375851?se=lC5Wgeej8RGxSf1iGXKoQA&utm_medium=api&utm_source=f62da352&v=B2CCC3B9C570DECDC2DB12F57E27CBA6D280241C"
     },
+    "3aad9113e478c7b2": {
+      "company": "Washington Metropolitan Area Transit Authority",
+      "first_seen": "2027-01-01T05:19:42Z",
+      "last_seen": "2027-01-01T05:19:42Z",
+      "location": "Green Meadow, Prince George's County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Executive Administrative Specialist- Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/6026556043?se=UKng_KIF8hGbVKIODjX_Zg&utm_medium=api&utm_source=f62da352&v=FF6EC8BFF420DB273B8E548A328633A74BCDB222"
+    },
     "3aada01824b7efb0": {
       "closed_at": "2026-11-06T22:41:53Z",
       "company": "Google",
@@ -38865,6 +38932,17 @@
       "status": "closed",
       "title": "Principal Business Program Manager to the Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5937836518?se=hkvrwpDO8RGBmZXVTlFBRg&utm_medium=api&utm_source=f62da352&v=4ED327242AAA130FC34A6E713323E12123DF8B23"
+    },
+    "3c6954e5aaa022ed": {
+      "company": "Washington Metropolitan Area Transit Authority",
+      "first_seen": "2027-01-01T05:19:42Z",
+      "last_seen": "2027-01-01T05:19:42Z",
+      "location": "Montgomery Village, Montgomery County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Executive Administrative Specialist- Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/6026556064?se=UKng_KIF8hGbVKIODjX_Zg&utm_medium=api&utm_source=f62da352&v=6CB9807A9FC40CA90233E35A6BE756BAD58DCA0A"
     },
     "3c6f37ff51446866": {
       "closed_at": "2026-12-14T03:12:54Z",
@@ -40377,6 +40455,17 @@
       "status": "closed",
       "title": "Veterinarian - Area Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5856777055?se=jBBNEkyh8RGibI7KeL9hYA&utm_medium=api&utm_source=f62da352&v=D03645486DB58FBE732C92FF26CE5578AA3BD711"
+    },
+    "3e9a5bf7d2ef889f": {
+      "company": "Oracle",
+      "first_seen": "2027-01-01T05:19:42Z",
+      "last_seen": "2027-01-01T05:19:42Z",
+      "location": "Nashville, Davidson County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Sr. Principal Technical Program Manager (Chief of Staff)",
+      "url": "https://www.adzuna.com/land/ad/6026557768?se=UKng_KIF8hGbVKIODjX_Zg&utm_medium=api&utm_source=f62da352&v=06878856093B7265E32E047C1844C6E5CEA48C65"
     },
     "3e9bb06e6547f5c9": {
       "closed_at": "2026-07-24T08:23:51Z",
@@ -46417,7 +46506,7 @@
     "47e021aa6965b9e7": {
       "company": "Washington Metropolitan Area Transit Authority",
       "first_seen": "2026-12-31T13:52:46Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "Fort Myer, Arlington County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -48108,7 +48197,7 @@
     "4a509b38bde92241": {
       "company": "Boston Symphony Orchestra",
       "first_seen": "2026-12-30T04:54:23Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "Boston, Suffolk County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -49269,13 +49358,14 @@
       "url": "https://www.adzuna.com/land/ad/5927893461?se=zJWBkhTI8RGzTbLyus6u7g&utm_medium=api&utm_source=f62da352&v=DA8E4E77D51FD8DB08FDDA23FE20F047E1A6FB2C"
     },
     "4c638381a227340d": {
+      "closed_at": "2027-01-01T05:19:42Z",
       "company": "Department of Veterans Affairs",
       "first_seen": "2026-12-31T23:08:38Z",
       "last_seen": "2026-12-31T23:08:38Z",
       "location": "Montrose, Westchester County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Associate Chief of Staff - Geriatrics and Rehabilitation",
       "url": "https://www.adzuna.com/land/ad/6025724333?se=dA1fKm8F8hGjwMy-SKw07g&utm_medium=api&utm_source=f62da352&v=46A84CC7F140000CDD60A3ECAECAD3C8E15E7AEA"
     },
@@ -53444,13 +53534,14 @@
       "url": "https://www.adzuna.com/land/ad/5836534898?se=UAYsN--V8RGiYpuj0Q3xbQ&utm_medium=api&utm_source=f62da352&v=2835E9364FF3633E4C075FF3D4FA94A54D1158DC"
     },
     "52be9f9707b0ce27": {
+      "closed_at": "2027-01-01T05:19:42Z",
       "company": "US Tech Solutions",
       "first_seen": "2026-12-27T21:52:19Z",
       "last_seen": "2026-12-31T23:08:38Z",
       "location": "Campbell, Santa Clara County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff 26-31917",
       "url": "https://www.adzuna.com/details/6022760219?utm_medium=api&utm_source=f62da352"
     },
@@ -60090,6 +60181,17 @@
       "title": "Director, Chief of Staff, Workspace Product (Sunnyvale)",
       "url": "https://www.adzuna.com/land/ad/5814092320?se=UGfd7JSH8RG3tOkLR0Zx3w&utm_medium=api&utm_source=f62da352&v=1670770B3BE7F88742C1F997632BE8707971FBF2"
     },
+    "5dae4098b3cf04bc": {
+      "company": "Washington Metropolitan Area Transit Authority",
+      "first_seen": "2027-01-01T05:19:42Z",
+      "last_seen": "2027-01-01T05:19:42Z",
+      "location": "Greenbelt, Prince George's County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Executive Administrative Specialist- Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/6026556048?se=UKng_KIF8hGbVKIODjX_Zg&utm_medium=api&utm_source=f62da352&v=58A70DBDE0BEA899D33C76D73C2DC85A0AFA8F41"
+    },
     "5dbd82c95e07e23a": {
       "closed_at": "2026-09-05T09:56:29Z",
       "company": "LMK Recruiting Solutions",
@@ -66081,7 +66183,7 @@
     "66d2dc4c8064abb8": {
       "company": "Salesforce",
       "first_seen": "2026-12-31T13:52:46Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "New York City, New York",
       "slug": "adzuna",
       "source": "adzuna",
@@ -68034,13 +68136,14 @@
       "url": "https://www.adzuna.com/land/ad/5991091171?se=sIfksofx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=f62da352&v=6A87B4D8BE7F0A5B3AC0DB6F9CEEB6EB660F99D1"
     },
     "6a2e6e5ed42457cc": {
+      "closed_at": "2027-01-01T05:19:42Z",
       "company": "Washington Metropolitan Area Transit Authority",
       "first_seen": "2026-12-31T13:52:46Z",
       "last_seen": "2026-12-31T23:08:38Z",
       "location": "Landover Hills, Prince George's County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Executive Administrative Specialist- Chief of Staff",
       "url": "https://www.adzuna.com/details/6026556087?utm_medium=api&utm_source=f62da352"
     },
@@ -70639,7 +70742,7 @@
     "6e2f809fb51787df": {
       "company": "The Estate Agency",
       "first_seen": "2026-12-30T23:15:17Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "Florida",
       "slug": "adzuna",
       "source": "adzuna",
@@ -74214,7 +74317,7 @@
     "73a11ba2be7c81d9": {
       "company": "Rhode Island Department of Environmental Management",
       "first_seen": "2026-12-31T13:52:46Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "US",
       "slug": "adzuna",
       "source": "adzuna",
@@ -75977,7 +76080,7 @@
     "7690610c0ae3f4e4": {
       "company": "Arrow Electronics",
       "first_seen": "2026-12-30T13:39:09Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "Phoenix, Maricopa County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -77848,7 +77951,7 @@
     "79adca6600161ed8": {
       "company": "People Hive HR Consultancies LLC",
       "first_seen": "2026-12-28T15:33:26Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "New York, US",
       "slug": "adzuna",
       "source": "adzuna",
@@ -78327,7 +78430,7 @@
     "7a86697b0a9e12d9": {
       "company": "National Domestic Workers Alliance Inc",
       "first_seen": "2026-12-31T04:58:32Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "Chelsea and Clinton, Manhattan",
       "slug": "adzuna",
       "source": "adzuna",
@@ -80387,6 +80490,17 @@
       "title": "Area Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5860544026?se=qAxte6Oj8RGcfKYe_cIpvA&utm_medium=api&utm_source=f62da352&v=CD09FAC9ECAFD9969B298A01FB8AE0969CD62940"
     },
+    "7d553b0044e7aec3": {
+      "company": "Washington Metropolitan Area Transit Authority",
+      "first_seen": "2027-01-01T05:19:42Z",
+      "last_seen": "2027-01-01T05:19:42Z",
+      "location": "Bethesda, Montgomery County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Executive Administrative Specialist- Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/6026556073?se=UKng_KIF8hGbVKIODjX_Zg&utm_medium=api&utm_source=f62da352&v=62EA7747B2A507A30E60C098441DD1DCFA4DF4F6"
+    },
     "7d5900d1c80d9581": {
       "closed_at": "2026-07-30T08:21:43Z",
       "company": "Turing",
@@ -80450,7 +80564,7 @@
     "7d75e3a1620a8dbe": {
       "company": "Long of Chattanooga AutoMall",
       "first_seen": "2026-12-31T13:52:46Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "Harrison, Hamilton County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -86830,6 +86944,17 @@
       "title": "Director, OneHUB Business Liaison & Chief of Staff",
       "url": "https://www.adzuna.com/details/5887700259?utm_medium=api&utm_source=f62da352"
     },
+    "87a8e890cfb8534b": {
+      "company": "Washington Metropolitan Area Transit Authority",
+      "first_seen": "2027-01-01T05:19:42Z",
+      "last_seen": "2027-01-01T05:19:42Z",
+      "location": "Washington, D.C., US",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Executive Administrative Specialist- Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/6026547047?se=UKng_KIF8hGbVKIODjX_Zg&utm_medium=api&utm_source=f62da352&v=8984AEAA17232764D0ABCAEEB174F8206596EF30"
+    },
     "87aa3c08d9e914da": {
       "closed_at": "2026-09-05T14:33:57Z",
       "company": "Alivo",
@@ -90085,7 +90210,7 @@
     "8c7d92eb89a9b7e9": {
       "company": "Washington Metropolitan Area Transit Authority",
       "first_seen": "2026-12-31T13:52:46Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "Leesburg, Loudoun County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -91392,7 +91517,7 @@
     "8e9e980c6924015a": {
       "company": "Clera",
       "first_seen": "2026-12-29T14:31:16Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "New York City, New York",
       "slug": "adzuna",
       "source": "adzuna",
@@ -91677,13 +91802,14 @@
       "url": "https://www.adzuna.com/land/ad/5892736916?se=sNJO4zu38RGpV9S3FnLg6g&utm_medium=api&utm_source=f62da352&v=91FBF16954B5935C5D4838109C96DC9FF1F9A384"
     },
     "8f191279a0a25639": {
+      "closed_at": "2027-01-01T05:19:42Z",
       "company": "Washington Metropolitan Area Transit Authority",
       "first_seen": "2026-12-31T13:52:46Z",
       "last_seen": "2026-12-31T23:08:38Z",
       "location": "Greenbelt, Prince George's County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Executive Administrative Specialist- Chief of Staff",
       "url": "https://www.adzuna.com/details/6026556048?utm_medium=api&utm_source=f62da352"
     },
@@ -95348,13 +95474,14 @@
       "url": "https://www.adzuna.com/land/ad/5849283919?se=8HCJm5Sc8RGhArhxtbtVlg&utm_medium=api&utm_source=f62da352&v=899518FDEA2F9433DCEC1A400437DFF11DF89B73"
     },
     "9461b688dc356762": {
+      "closed_at": "2027-01-01T05:19:42Z",
       "company": "Oracle",
       "first_seen": "2026-12-27T21:52:19Z",
       "last_seen": "2026-12-31T23:08:38Z",
       "location": "Tallahassee, Leon County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Sr. Principal Technical Program Manager (Chief of Staff)",
       "url": "https://www.adzuna.com/details/6022793550?utm_medium=api&utm_source=f62da352"
     },
@@ -95993,6 +96120,17 @@
       "status": "closed",
       "title": "Veterinarian - Chief of Staff (Hiring Immediately)",
       "url": "https://www.adzuna.com/land/ad/5926589510?se=Pp72kn_H8RGbgYCAhP1dOA&utm_medium=api&utm_source=f62da352&v=3F72728427EF6BCD6202B3D98F2D1522BB93D353"
+    },
+    "95b7725895e5c9e4": {
+      "company": "TetraScience",
+      "first_seen": "2027-01-01T05:19:42Z",
+      "last_seen": "2027-01-01T05:19:42Z",
+      "location": "Cambridge, Middlesex County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff to the CEO, TetraScience",
+      "url": "https://www.adzuna.com/details/6026979020?utm_medium=api&utm_source=f62da352"
     },
     "95ba43568ac996d6": {
       "closed_at": "2026-08-30T11:13:57Z",
@@ -99069,7 +99207,7 @@
     "9a823605a0746dea": {
       "company": "Washington Metropolitan Area Transit Authority",
       "first_seen": "2026-12-31T13:52:46Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "Herndon, Fairfax County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -99176,7 +99314,7 @@
     "9ac477368314f5cc": {
       "company": "Eridu",
       "first_seen": "2026-12-31T13:52:46Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "Saratoga, Santa Clara County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -100325,13 +100463,14 @@
       "url": "https://www.adzuna.com/land/ad/5850465187?se=woohj12d8RGLv4j7pdq8Kg&utm_medium=api&utm_source=f62da352&v=A255477F97A1261139C1A39990A6168B6238E2DE"
     },
     "9c81dd5b4be68f00": {
+      "closed_at": "2027-01-01T05:19:42Z",
       "company": "Washington Metropolitan Area Transit Authority",
       "first_seen": "2026-12-31T13:52:46Z",
       "last_seen": "2026-12-31T23:08:38Z",
       "location": "Washington, D.C., US",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Executive Administrative Specialist- Chief of Staff",
       "url": "https://www.adzuna.com/details/6026547047?utm_medium=api&utm_source=f62da352"
     },
@@ -104859,6 +104998,17 @@
       "title": "Strategy and Operations Principal Lead, GBO Chief of Staff Team",
       "url": "https://www.adzuna.com/land/ad/5941141277?se=UMifu-rQ8RGPaZVSYNnKZQ&utm_medium=api&utm_source=f62da352&v=BF1E9CE6DFFDCF0FB51B0A91AE36AC1029363E7C"
     },
+    "a3496629f103e5ef": {
+      "company": "Washington Metropolitan Area Transit Authority",
+      "first_seen": "2027-01-01T05:19:42Z",
+      "last_seen": "2027-01-01T05:19:42Z",
+      "location": "Landover Hills, Prince George's County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Executive Administrative Specialist- Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/6026556087?se=UKng_KIF8hGbVKIODjX_Zg&utm_medium=api&utm_source=f62da352&v=8315F0250009D9F5D75E561D6CEDFB984E88CAC2"
+    },
     "a35bfd9b49dad043": {
       "closed_at": "2026-08-01T08:16:04Z",
       "company": "EASearch,LLC",
@@ -104884,13 +105034,14 @@
       "url": "https://www.adzuna.com/land/ad/5888676063?se=xOudX0yz8RG0QeQxJsRAzA&utm_medium=api&utm_source=f62da352&v=3843C0F583A6A6A7948DA5EB0D49FED928AD0F88"
     },
     "a35f633df1641f61": {
+      "closed_at": "2027-01-01T05:19:42Z",
       "company": "Banfield Pet Hospital",
       "first_seen": "2026-12-26T21:22:20Z",
       "last_seen": "2026-12-31T23:08:38Z",
       "location": "Old Sixth Ward, Houston",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Veterinarian - Area Chief of Staff",
       "url": "https://www.adzuna.com/details/6021974103?utm_medium=api&utm_source=f62da352"
     },
@@ -104981,7 +105132,7 @@
     "a376486084b0043e": {
       "company": "Scale AI",
       "first_seen": "2026-12-02T01:09:47Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "San Francisco, CA",
       "slug": "scaleai",
       "source": "greenhouse",
@@ -105410,13 +105561,14 @@
       "url": "https://www.adzuna.com/land/ad/5878364482?se=TJW7kMyt8RGKhrN6RT1scQ&utm_medium=api&utm_source=f62da352&v=9B37A66D196CB3FB3FA9C2D9798D1FE8E1474137"
     },
     "a4119c6ee081eea6": {
+      "closed_at": "2027-01-01T05:19:42Z",
       "company": "Washington Metropolitan Area Transit Authority",
       "first_seen": "2026-12-31T13:52:46Z",
       "last_seen": "2026-12-31T23:08:38Z",
       "location": "Green Meadow, Prince George's County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Executive Administrative Specialist- Chief of Staff",
       "url": "https://www.adzuna.com/details/6026556043?utm_medium=api&utm_source=f62da352"
     },
@@ -105735,7 +105887,7 @@
     "a46f441452563604": {
       "company": "Idera, Inc.",
       "first_seen": "2026-12-31T23:08:38Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "Austin, Travis County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -108278,7 +108430,7 @@
     "a91c5b5b62c5a707": {
       "company": "Washington Metropolitan Area Transit Authority",
       "first_seen": "2026-12-31T13:52:46Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "Tysons, Fairfax County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -109597,7 +109749,7 @@
     "aad2b0dded222f0d": {
       "company": "Washington Metropolitan Area Transit Authority",
       "first_seen": "2026-12-31T13:52:46Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "Fairfax, Fairfax County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -109704,7 +109856,7 @@
     "aae9e754210965b8": {
       "company": "Washington Metropolitan Area Transit Authority",
       "first_seen": "2026-12-31T13:52:46Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "Reston, Fairfax County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -120297,13 +120449,14 @@
       "url": "https://www.adzuna.com/land/ad/5890556396?se=lDhU7mq18RGk6dCvHcHp9g&utm_medium=api&utm_source=f62da352&v=BE360F13A5587839450A17CF906377C5DA15E5A5"
     },
     "bb2db9db50e01c2c": {
+      "closed_at": "2027-01-01T05:19:42Z",
       "company": "GoAnimate",
       "first_seen": "2026-12-27T12:39:23Z",
       "last_seen": "2026-12-31T23:08:38Z",
       "location": "San Mateo, San Mateo County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/details/6022589069?utm_medium=api&utm_source=f62da352"
     },
@@ -123751,6 +123904,17 @@
       "title": "Chief of Staff & Strategic Operations",
       "url": "https://www.adzuna.com/details/5886533486?utm_medium=api&utm_source=f62da352"
     },
+    "c02dd1af3fcae383": {
+      "company": "Jobgether",
+      "first_seen": "2027-01-01T05:19:42Z",
+      "last_seen": "2027-01-01T05:19:42Z",
+      "location": "Washington, Washington, D.C.",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Chief of Staff",
+      "url": "https://www.adzuna.com/details/6026394999?utm_medium=api&utm_source=f62da352"
+    },
     "c02f2c554231f6ee": {
       "closed_at": "2026-10-21T11:09:05Z",
       "company": "Hewlett Packard Enterprise",
@@ -127134,6 +127298,17 @@
       "status": "closed",
       "title": "Chief of Staff, Acquisitions Project Manager, Business Cards & Payments (Remote-Eligible)",
       "url": "https://www.adzuna.com/details/5922061125?utm_medium=api&utm_source=f62da352"
+    },
+    "c50700f7a3031980": {
+      "company": "Washington Metropolitan Area Transit Authority",
+      "first_seen": "2027-01-01T05:19:42Z",
+      "last_seen": "2027-01-01T05:19:42Z",
+      "location": "North College Park, Prince George's County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Executive Administrative Specialist- Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/6026556038?se=UKng_KIF8hGbVKIODjX_Zg&utm_medium=api&utm_source=f62da352&v=95D754D71A16471D53EEAD07A9CAA19AADB3F543"
     },
     "c509a20b5c6416ff": {
       "closed_at": "2026-09-19T03:05:28Z",
@@ -131372,13 +131547,14 @@
       "url": "https://www.adzuna.com/land/ad/5890556396?se=ntEQhAe18RG6ruDA1OQXbQ&utm_medium=api&utm_source=f62da352&v=BE360F13A5587839450A17CF906377C5DA15E5A5"
     },
     "cc07c45306f85b08": {
+      "closed_at": "2027-01-01T05:19:42Z",
       "company": "Washington Metropolitan Area Transit Authority",
       "first_seen": "2026-12-31T13:52:46Z",
       "last_seen": "2026-12-31T23:08:38Z",
       "location": "Riverdale, Prince George's County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Executive Administrative Specialist- Chief of Staff",
       "url": "https://www.adzuna.com/details/6026556080?utm_medium=api&utm_source=f62da352"
     },
@@ -132895,13 +133071,14 @@
       "url": "https://www.adzuna.com/land/ad/5955864809?se=-H-y6GTa8RGMj86c16zqBQ&utm_medium=api&utm_source=f62da352&v=D6C88E05E7E642152A4A24354C2AABCDD2B05F03"
     },
     "ce377df6c06ecfd1": {
+      "closed_at": "2027-01-01T05:19:42Z",
       "company": "Washington Metropolitan Area Transit Authority",
       "first_seen": "2026-12-31T13:52:46Z",
       "last_seen": "2026-12-31T23:08:38Z",
       "location": "North College Park, Prince George's County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Executive Administrative Specialist- Chief of Staff",
       "url": "https://www.adzuna.com/details/6026556038?utm_medium=api&utm_source=f62da352"
     },
@@ -135568,6 +135745,17 @@
       "status": "closed",
       "title": "Special Projects Coordinator- Chief of Staff & Government Relations",
       "url": "https://www.adzuna.com/land/ad/5850460258?se=CsqUvY6d8RGAqoiRcLlpzA&utm_medium=api&utm_source=f62da352&v=35B1136630C0EB71D16A4EA6F84FB528D96797E3"
+    },
+    "d25f6b3514dbdcf5": {
+      "company": "Washington Metropolitan Area Transit Authority",
+      "first_seen": "2027-01-01T05:19:42Z",
+      "last_seen": "2027-01-01T05:19:42Z",
+      "location": "Wheaton, Montgomery County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Executive Administrative Specialist- Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/6026556060?se=UKng_KIF8hGbVKIODjX_Zg&utm_medium=api&utm_source=f62da352&v=1CADB4010BAA3D6024C418029FAB0BF762C1BF57"
     },
     "d25fe9dfa9ae511a": {
       "closed_at": "2026-12-05T23:49:33Z",
@@ -139012,6 +139200,17 @@
       "status": "closed",
       "title": "Chief of Staff to the CEO \u2014 Strategic Growth & Operations",
       "url": "https://www.adzuna.com/land/ad/5865092092?se=Stnc9nim8RG5At0T0GlLXQ&utm_medium=api&utm_source=f62da352&v=F2F8394E9F0A2540D29555B457B422B1E58B0BE8"
+    },
+    "d7b826fcd0917d06": {
+      "company": "Washington Metropolitan Area Transit Authority",
+      "first_seen": "2027-01-01T05:19:42Z",
+      "last_seen": "2027-01-01T05:19:42Z",
+      "location": "North Bethesda, Montgomery County",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Executive Administrative Specialist- Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/6026556041?se=UKng_KIF8hGbVKIODjX_Zg&utm_medium=api&utm_source=f62da352&v=8EE2E35CFB78E45111DF71B2FA304F6CBA618E0E"
     },
     "d7b9c87fb358c075": {
       "closed_at": "2026-12-23T13:04:42Z",
@@ -143309,6 +143508,17 @@
       "title": "Veterinarian Area Chief of Staff (Hiring Immediately)",
       "url": "https://www.adzuna.com/land/ad/5968717630?se=RIEtY-fi8RGAtfNnuAPCqQ&utm_medium=api&utm_source=f62da352&v=9FFFFF2EE4AFF0BE73DA2577C6221302F1A1CD42"
     },
+    "de2860101bd45991": {
+      "company": "The Hire Standard",
+      "first_seen": "2027-01-01T05:19:42Z",
+      "last_seen": "2027-01-01T05:19:42Z",
+      "location": "San Francisco, California",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "Executive Personal Assistant to the CEO and Chief of Staff",
+      "url": "https://www.adzuna.com/details/6026259818?utm_medium=api&utm_source=f62da352"
+    },
     "de2c94e451cc09e8": {
       "closed_at": "2026-08-22T06:34:34Z",
       "company": "Oracle",
@@ -143972,7 +144182,7 @@
     "df2ad69c8314fa5d": {
       "company": "Washington Metropolitan Area Transit Authority",
       "first_seen": "2026-12-31T13:52:46Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "North Springfield, Fairfax County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -144063,6 +144273,17 @@
       "status": "closed",
       "title": "Chief of Staff",
       "url": "https://www.adzuna.com/land/ad/5910839538?se=EOsbNBDA8RGN96JAzfykhw&utm_medium=api&utm_source=f62da352&v=CDA50F3EA1BA06E72EE6EF98E74BDE2218729757"
+    },
+    "df505360b089b2a0": {
+      "company": "Industrious",
+      "first_seen": "2027-01-01T05:19:42Z",
+      "last_seen": "2027-01-01T05:19:42Z",
+      "location": "Grand Central, Manhattan",
+      "slug": "adzuna",
+      "source": "adzuna",
+      "status": "active",
+      "title": "VP, Chief of Staff",
+      "url": "https://www.adzuna.com/land/ad/6027005723?se=UKng_KIF8hGbVKIODjX_Zg&utm_medium=api&utm_source=f62da352&v=7B22634EB8A9589E5BA4164A4501938ABA9799E7"
     },
     "df551bb62eaf16da": {
       "closed_at": "2026-07-30T08:21:43Z",
@@ -144511,7 +144732,7 @@
     "e00486c1dd2f0846": {
       "company": "Rockstar",
       "first_seen": "2026-12-29T23:04:16Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "US",
       "slug": "adzuna",
       "source": "adzuna",
@@ -146022,7 +146243,7 @@
     "e254eb224b0b4cd4": {
       "company": "Washington Metropolitan Area Transit Authority",
       "first_seen": "2026-12-31T13:52:46Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "West Falls Church, Fairfax County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -147099,13 +147320,14 @@
       "url": "https://www.adzuna.com/land/ad/5961059131?se=ullyZdTd8RGAkYfgqEGHtA&utm_medium=api&utm_source=f62da352&v=B15E38566CE3E94336A4D2FCD66E72A1FFFBA0E2"
     },
     "e3e750ad290a0532": {
+      "closed_at": "2027-01-01T05:19:42Z",
       "company": "Washington Metropolitan Area Transit Authority",
       "first_seen": "2026-12-31T13:52:46Z",
       "last_seen": "2026-12-31T23:08:38Z",
       "location": "Chillum, Prince George's County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Executive Administrative Specialist- Chief of Staff",
       "url": "https://www.adzuna.com/details/6026556056?utm_medium=api&utm_source=f62da352"
     },
@@ -150460,7 +150682,7 @@
     "e8955da9ba2c6330": {
       "company": "Cpohq",
       "first_seen": "2026-12-31T04:58:32Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "New York City, New York",
       "slug": "adzuna",
       "source": "adzuna",
@@ -153121,13 +153343,14 @@
       "url": "https://www.adzuna.com/details/5886533484?utm_medium=api&utm_source=f62da352"
     },
     "ed2bb7077e54ac3c": {
+      "closed_at": "2027-01-01T05:19:42Z",
       "company": "Washington Metropolitan Area Transit Authority",
       "first_seen": "2026-12-31T13:52:46Z",
       "last_seen": "2026-12-31T23:08:38Z",
       "location": "Martins Additions, Montgomery County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Executive Administrative Specialist- Chief of Staff",
       "url": "https://www.adzuna.com/details/6026556072?utm_medium=api&utm_source=f62da352"
     },
@@ -153950,7 +154173,7 @@
     "ee7696d0f5b1758f": {
       "company": "Eridu Corporation",
       "first_seen": "2026-12-31T04:58:32Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "Saratoga, Santa Clara County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -154501,7 +154724,7 @@
     "ef09b1dbf399664b": {
       "company": "Washington Metropolitan Area Transit Authority",
       "first_seen": "2026-12-31T13:52:46Z",
-      "last_seen": "2026-12-31T23:08:38Z",
+      "last_seen": "2027-01-01T05:19:42Z",
       "location": "Wolf Trap, Halifax County",
       "slug": "adzuna",
       "source": "adzuna",
@@ -158434,13 +158657,14 @@
       "url": "https://www.adzuna.com/details/5987690793?utm_medium=api&utm_source=f62da352"
     },
     "f4f2d7180f1fbc82": {
+      "closed_at": "2027-01-01T05:19:42Z",
       "company": "Washington Metropolitan Area Transit Authority",
       "first_seen": "2026-12-31T13:52:46Z",
       "last_seen": "2026-12-31T23:08:38Z",
       "location": "North Bethesda, Montgomery County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Executive Administrative Specialist- Chief of Staff",
       "url": "https://www.adzuna.com/details/6026556041?utm_medium=api&utm_source=f62da352"
     },
@@ -162297,13 +162521,14 @@
       "url": "https://www.adzuna.com/land/ad/5868825529?se=LES6Hdan8RGAquma5vUeHg&utm_medium=api&utm_source=f62da352&v=7E88DE9D7AF38B849647ED4B8FCC5606B342EED2"
     },
     "faf55da4e2b4a6c4": {
+      "closed_at": "2027-01-01T05:19:42Z",
       "company": "Oracle",
       "first_seen": "2026-12-31T13:52:46Z",
       "last_seen": "2026-12-31T23:08:38Z",
       "location": "Nashville, Davidson County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Sr. Principal Technical Program Manager (Chief of Staff)",
       "url": "https://www.adzuna.com/details/6026557768?utm_medium=api&utm_source=f62da352"
     },
@@ -163460,13 +163685,14 @@
       "url": "https://www.adzuna.com/land/ad/5932929740?se=ZmaNCGvL8RGjutuTSb6jOA&utm_medium=api&utm_source=f62da352&v=EFA551920A3D0A8EBED468E049645BB3AE5AA995"
     },
     "fc96070a3d4f59d1": {
+      "closed_at": "2027-01-01T05:19:42Z",
       "company": "Washington Metropolitan Area Transit Authority",
       "first_seen": "2026-12-31T13:52:46Z",
       "last_seen": "2026-12-31T23:08:38Z",
       "location": "Montgomery Village, Montgomery County",
       "slug": "adzuna",
       "source": "adzuna",
-      "status": "active",
+      "status": "closed",
       "title": "Executive Administrative Specialist- Chief of Staff",
       "url": "https://www.adzuna.com/details/6026556064?utm_medium=api&utm_source=f62da352"
     },
@@ -165679,5 +165905,5 @@
       "url": "https://www.adzuna.com/details/5816410970?utm_medium=api&utm_source=f62da352"
     }
   },
-  "last_run": "2026-12-31T23:08:38Z"
+  "last_run": "2027-01-01T05:19:42Z"
 }
